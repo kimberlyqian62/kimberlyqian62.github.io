@@ -1,0 +1,460 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Kimberly Qian｜AI Product Lead</title>
+<meta name="claude:search" content="A personal portfolio website for an AI product lead. The hero shows the name in capitals, a one-line pitch and three key numbers on the left, and a living avatar on the right that follows the cursor, blinks, stretches when dragged and reacts to clicks, on a soft blue, mint and lime mist background. It switches between English and Chinese. Similar to a product manager portfolio landing page.">
+<meta name="description" content="Kimberly Qian, AI product lead driving 0-to-1 impact with strategy and product rigor." />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@300;400;500;600;700&family=Instrument+Serif:ital@1&display=swap" rel="stylesheet" />
+<style>
+:root{--bg:#FBFBFA;--ink:#121212;--muted:#6B6B70;--line:rgba(18,18,18,.08);--blue:#D9E4F7;--mint:#D6F0E6;--lime:#E6F5A3;--lime2:#D9F07A;--panel:#EEF2F7}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html,body{background:var(--bg);color:var(--ink);font-family:'Figtree',sans-serif}
+main{background:var(--bg);overflow-x:clip;position:relative}
+img{display:block}
+a{color:inherit;text-decoration:none}
+.grain{position:fixed;inset:0;pointer-events:none;z-index:100;opacity:.06;mix-blend-mode:multiply;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+.ink-grad{background:linear-gradient(180deg,#121212 35%,#5D6880 100%);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
+.sec-heading{font-weight:600;text-transform:uppercase;line-height:1;letter-spacing:-.035em;text-align:center;font-size:clamp(3rem,12vw,160px)}
+.hl{background:radial-gradient(closest-side,var(--lime2),rgba(230,245,163,.55) 70%,transparent);border-radius:999px;padding:0 .25em;box-shadow:0 0 18px 2px rgba(217,240,122,.45)}
+
+/* FadeIn */
+.fade-in{opacity:0;transform:translate(var(--fade-x,0px),var(--fade-y,30px))}
+.fade-in.in{opacity:1;transform:none}
+
+/* Experience button */
+.xp-btn{display:inline-flex;align-items:center;gap:12px;border-radius:9999px;background:var(--ink);color:#fff;font-weight:500;text-transform:uppercase;letter-spacing:.1em;padding:8px 26px 8px 8px;font-size:12px;line-height:16px;white-space:nowrap;transition:transform .25s,box-shadow .25s}
+.xp-btn .ic{width:32px;height:32px;border-radius:999px;background:var(--lime);color:var(--ink);display:grid;place-items:center;font-size:15px;transition:transform .25s}
+.xp-btn:hover{transform:translateY(-2px);box-shadow:0 10px 30px rgba(217,240,122,.55)}
+.xp-btn:hover .ic{transform:rotate(45deg)}
+@media(min-width:640px){.xp-btn{font-size:14px;padding:9px 32px 9px 9px}.xp-btn .ic{width:36px;height:36px}}
+@media(min-width:768px){.xp-btn{font-size:15px;padding:10px 38px 10px 10px}.xp-btn .ic{width:40px;height:40px}}
+
+.live-btn{display:inline-block;border-radius:9999px;border:1.5px solid var(--ink);color:var(--ink);font-weight:500;text-transform:uppercase;letter-spacing:.1em;padding:11px 28px;font-size:13px;transition:background .2s,color .2s;white-space:nowrap}
+.live-btn:hover{background:var(--ink);color:#fff}
+@media(min-width:640px){.live-btn{padding:13px 36px;font-size:15px}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<div class="grain" aria-hidden="true"></div>
+<main>
+
+<!-- 1. HERO -->
+<style>
+.hero{position:relative;min-height:100vh;display:flex;flex-direction:column;overflow-x:clip}
+.mist{position:absolute;border-radius:50%;filter:blur(60px);pointer-events:none;animation:drift 18s ease-in-out infinite alternate}
+.m1{width:55vw;height:55vw;max-width:780px;max-height:780px;background:var(--blue);top:-18%;right:-12%}
+.m2{width:45vw;height:45vw;max-width:640px;max-height:640px;background:var(--mint);bottom:-20%;left:-12%;animation-duration:22s}
+.m3{width:26vw;height:26vw;max-width:380px;max-height:380px;background:var(--lime);bottom:-8%;left:30%;opacity:.5;animation-duration:26s}
+@keyframes drift{from{transform:translate(0,0) scale(1)}to{transform:translate(4vw,3vh) scale(1.08)}}
+.nav{position:relative;z-index:20;display:flex;justify-content:space-between;align-items:center;padding:22px 24px 0;max-width:1320px;width:100%;margin:0 auto}
+.brand{font-weight:600;font-size:20px;letter-spacing:.08em;color:#14161B}
+.cvlink{display:inline-flex;align-items:center;gap:8px;font-weight:500;font-size:15px;padding:9px 4px;border-bottom:1.5px solid var(--ink)}
+.cvlink span{transition:transform .2s}.cvlink:hover span{transform:translate(2px,-2px)}
+.links{display:flex;align-items:center;gap:2px;padding:5px;border-radius:999px;background:rgba(255,255,255,.66);border:1px solid rgba(255,255,255,.95);box-shadow:0 8px 28px rgba(60,80,120,.1);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px)}
+.links a.cv{background:var(--ink);color:#fff;margin-left:4px}
+.links a.cv span{color:var(--lime2)}
+.links a.cv:hover{background:#2E3138}
+.links a{font-weight:500;font-size:15px;color:var(--ink);padding:10px 16px;border-radius:999px;transition:background .2s}
+.links a:hover{background:var(--lime)}
+.hgrid{position:relative;z-index:5;flex:1;display:grid;grid-template-columns:minmax(0,1fr);align-items:center;gap:8px;max-width:1320px;width:100%;margin:0 auto;padding:16px 24px 48px}
+.htext{order:2}
+.eyebrow{display:flex;align-items:center;gap:14px;font-size:12px;font-weight:600;letter-spacing:.28em;text-transform:uppercase;color:#7A8650;margin-bottom:28px}
+.eyebrow i{width:36px;height:1.5px;background:#B9CB6A}
+.hname{font-weight:600;text-transform:uppercase;letter-spacing:-.02em;line-height:.95;white-space:nowrap;font-size:clamp(34px,9vw,92px);margin-bottom:24px;color:#14161B}
+.hsub{font-size:clamp(18px,1.6vw,23px);line-height:1.45;color:#5C6069;max-width:27ch;letter-spacing:-.005em}
+.stats{display:grid;grid-template-columns:repeat(3,auto);justify-content:start;margin-top:clamp(40px,7vh,64px)}
+.stats>div{padding:0 clamp(18px,2.4vw,36px)}
+.stats>div:first-child{padding-left:0}
+.stats>div+div{border-left:1px solid rgba(20,22,27,.1)}
+.stats b{display:block;font-weight:500;letter-spacing:-.035em;font-size:clamp(28px,2.6vw,40px);line-height:1;color:#14161B}
+.stats b i{font-style:normal;color:#9DB247;font-weight:400;margin:0 .08em;font-size:.78em;position:relative;top:-.12em}
+@media(max-width:600px){.stats{grid-template-columns:repeat(3,minmax(0,1fr))}.stats>div{padding:0 12px}.stats span{white-space:normal!important;letter-spacing:.08em!important;line-height:1.35}}
+.stats span{display:block;margin-top:12px;font-size:clamp(10px,.78vw,11.5px);font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:#8A8E86;white-space:nowrap}
+.hsub b{font-weight:500;color:#14161B}
+.portrait{position:relative;order:1;justify-self:center;width:min(70vw,330px)}
+.portrait .halo{position:absolute;inset:18% 10% 16%;border-radius:50%;background:conic-gradient(from 0deg,var(--blue),var(--mint),var(--lime),#E4DEF3,var(--blue));filter:blur(46px);opacity:.7;animation:spin 16s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+.hero-portrait-wrap{position:relative;touch-action:pan-y}
+.hero-portrait-inner{position:relative}
+.hero-portrait-inner img{display:block;width:100%;height:auto;object-fit:contain;user-select:none;-webkit-user-drag:none;filter:drop-shadow(0 24px 40px rgba(60,80,120,.16))}
+#faceGl{position:absolute;left:-35%;top:-35%;width:170%;height:170%;pointer-events:none;filter:drop-shadow(0 24px 40px rgba(60,80,120,.16))}
+#faceProps{position:absolute;inset:0;pointer-events:none}
+#faceFly,#faceHand{position:absolute;opacity:0;transition:opacity .2s;transform:translate(-50%,-50%)}
+#faceFly{width:6%;fill:#111}
+#faceFly .wing{fill:rgba(220,235,255,.7);transform-origin:16px 15px;animation:flap .05s linear infinite alternate}
+#faceFly .wing.r{animation-direction:alternate-reverse}
+@keyframes flap{from{transform:rotate(-16deg)}to{transform:rotate(16deg)}}
+#faceHand{width:11%;fill:#fff;stroke:#0c0c0c;stroke-width:1.4;stroke-linejoin:round}
+#faceHand .grab{display:none}
+#faceHand.shut .open{display:none}
+#faceHand.shut .grab{display:block}
+@media(min-width:900px){
+ .nav{padding:30px 48px 0}
+ .brand{font-size:21px}
+ .links a{font-size:16px;padding:11px 20px}
+ .hgrid{grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:24px;padding:24px 48px 64px}
+ .htext{order:1}
+ .hname{font-size:clamp(52px,5.6vw,88px)}
+ .portrait{order:2;width:clamp(400px,38vw,580px)}
+}
+@media(max-width:480px){.links a{padding:9px 13px;font-size:14px}.brand{font-size:20px}.links a{padding:8px 10px}}
+
+/* nav: centred pill, CV on the right */
+.nav{display:grid!important;grid-template-columns:1fr auto 1fr}
+.links{grid-column:2;display:flex;gap:2px;padding:5px;border-radius:999px;background:rgba(255,255,255,.7)!important;border:1px solid rgba(255,255,255,.95);box-shadow:0 8px 28px rgba(60,80,120,.1)}
+.links a{font-size:14px!important;font-weight:500;color:#14161B;padding:9px 18px!important;border-radius:999px;transition:background .2s,box-shadow .2s}
+.links a:hover,.links a:first-child{background:#fff!important;box-shadow:0 2px 8px rgba(60,80,120,.08)}
+.links:hover a:first-child:not(:hover){background:transparent!important;box-shadow:none}
+.nav .cv{display:inline-flex;align-items:center;gap:8px;background:#14161B;color:#fff;font-weight:500;font-size:14px;padding:10px 18px;border-radius:999px;transition:background .2s}
+.nav .cv span{color:var(--lime2);transition:transform .2s}.nav .cv:hover{background:#2E3138}.nav .cv:hover span{transform:translate(2px,-2px)}
+@media(max-width:600px){.links a{padding:8px 12px!important;font-size:13px!important}.nav{grid-template-columns:1fr auto}.links{grid-column:1;justify-self:start}.nav .cv{grid-column:2}}
+.stats b{font-size:clamp(20px,1.85vw,28px)!important}
+.stats span{margin-top:9px!important}
+@media(min-width:900px){.portrait{left:3vw}}
+html{scroll-behavior:smooth}
+
+.navr{grid-column:3;justify-self:end;display:flex;align-items:center;gap:18px}
+.lang{display:flex;align-items:center;gap:2px}
+.lang i{font-style:normal;color:#C3C6CC;font-size:13px}
+.lang button{font-family:inherit;font-size:14px;font-weight:500;line-height:1;border:0;background:transparent;color:#A3A7AE;padding:6px 4px;cursor:pointer;transition:color .2s}
+.lang button:hover{color:#5C6069}
+.lang button[aria-pressed="true"]{color:#14161B}
+html[lang="zh"] body{font-family:'Figtree','PingFang SC','Hiragino Sans GB','Noto Sans SC','Microsoft YaHei',sans-serif}
+html[lang="zh"] .hsub{letter-spacing:.01em}
+@media(max-width:600px){.navr{grid-column:2;gap:10px}.lang button{padding:6px 2px}}
+.hsub b{font-weight:inherit!important;color:inherit!important}
+.stats b{color:#7A8650!important}
+.stats b i{color:inherit!important}
+</style>
+<section class="hero" id="top">
+  <div class="mist m1" aria-hidden="true"></div><div class="mist m2" aria-hidden="true"></div><div class="mist m3" aria-hidden="true"></div>
+  <nav class="nav fade-in" style="--fade-y:-20px" data-delay="0">
+    <div class="links"><a href="#about">About</a><a href="#projects">Products</a><a href="#strategy">Strategy</a></div>
+    <div class="navr"><div class="lang" role="group" aria-label="Language"><button type="button" data-lang="en" aria-pressed="true">EN</button><i>/</i><button type="button" data-lang="zh" aria-pressed="false">中</button></div></div>
+  </nav>
+  <div class="hgrid">
+    <div class="htext">
+      <div class="eyebrow fade-in" style="--fade-y:20px" data-delay="100"><i></i>AI Product Lead</div>
+      <h1 class="hname fade-in" style="--fade-y:40px" data-delay="180">Kimberly Qian</h1>
+      <p class="hsub fade-in" style="--fade-y:20px" data-delay="320">Driving <b>0&#8209;to&#8209;1</b> impact with product &amp; strategy rigor.</p>
+      <div class="stats fade-in" style="--fade-y:20px" data-delay="440">
+        <div><b>0<i>&rarr;</i>1</b><span>Agent, idea to launch</span></div>
+        <div><b>$1M</b><span>New annual revenue</span></div>
+        <div><b>6 yrs</b><span>In business strategy</span></div>
+      </div>
+    </div>
+    <div class="portrait" id="portrait">
+      <div class="fade-in" style="--fade-y:30px;position:relative" data-delay="450">
+        <div class="halo" aria-hidden="true"></div>
+        <div class="hero-portrait-wrap" id="magnetWrap">
+          <div class="hero-portrait-inner">
+            <img id="faceFallback" alt="Kimberly Qian" />
+            <canvas id="faceGl" aria-hidden="true"></canvas>
+            <div id="faceProps" aria-hidden="true">
+              <svg id="faceFly" viewBox="0 0 32 32"><path class="wing" d="M15 15C12 9.500 4.500 8.500 2 13c2.500 4.500 10 4.500 13 2z"/><path class="wing r" d="M17 15c3-5.500 10.500-6.500 13-2-2.500 4.500-10 4.500-13 2z"/><ellipse cx="16" cy="19.500" rx="4" ry="6.500"/><circle cx="16" cy="11.500" r="3.300"/></svg>
+              <svg id="faceHand" viewBox="0 0 32 32"><path class="open" d="M10.500 16.500V8.200a1.800 1.800 0 0 1 3.600 0V14v-8a1.800 1.800 0 0 1 3.600 0V14 7a1.800 1.800 0 0 1 3.600 0v8-5a1.800 1.800 0 0 1 3.600 0v10.500c0 5-3.400 8.500-8.400 8.500-3.600 0-5.700-1.600-7.600-4.600l-3.500-5.600c-.6-1 .1-2.200 1.200-2.400 1-.2 1.900.2 2.600 1z"/><path class="grab" d="M10.500 17v-3.300a1.800 1.800 0 0 1 3.600 0V14v-1.800a1.800 1.800 0 0 1 3.600 0V14v-1.300a1.800 1.800 0 0 1 3.600 0V14v-.3a1.800 1.800 0 0 1 3.600 0v6.800c0 5-3.400 8.500-8.400 8.500-3.600 0-5.700-1.600-7.600-4.600l-2.300-3.700c-.6-1 .1-2.200 1.200-2.400 1-.2 1.900.2 2.700 1z"/></svg>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 3. ABOUT -->
+<style>
+.about{position:relative;min-height:100vh;display:flex;align-items:center;padding:120px 20px 96px;overflow:hidden}
+.about .mist.a1{width:42vw;height:42vw;max-width:560px;max-height:560px;background:var(--mint);bottom:-8%;left:-14%;opacity:.75}
+.about .mist.a2{width:36vw;height:30vw;max-width:520px;max-height:420px;background:var(--lime);bottom:-16%;left:36%;opacity:.55}
+.about .mist.a3{width:34vw;height:34vw;max-width:480px;max-height:480px;background:var(--blue);top:-10%;right:-10%;opacity:.6}
+.ab-grid{position:relative;z-index:2;width:100%;max-width:1240px;margin:0 auto;display:grid;gap:56px}
+.ab-tag{display:inline-flex;align-items:center;gap:10px;padding:10px 20px;border-radius:999px;background:#5E6B2A;border:1px solid #5E6B2A;font-size:13px;font-weight:600;letter-spacing:.22em;text-transform:uppercase;color:#fff;margin-bottom:28px}
+.ab-tag i{width:7px;height:7px;border-radius:50%;background:#E6F5A3}
+.ab-h{font-weight:600;letter-spacing:-.03em;line-height:1.1;color:#3A4660;font-size:clamp(34px,3.3vw,50px);max-width:19ch}
+.ab-h .w{display:inline-block;white-space:nowrap}
+.ab-h .c{opacity:.14}
+.ab-h .pbr{display:block;height:1em}
+.ab-h .ser{font-family:'Instrument Serif',Georgia,serif;font-style:italic;font-weight:400;color:#6A7A34;font-size:1.14em;letter-spacing:-.005em;line-height:1}
+html[lang="zh"] .ab-h .ser{font-family:inherit;font-style:normal;font-weight:600;font-size:1em}
+.about .hl{color:#6A7A34;font-weight:600;white-space:nowrap;background:none;box-shadow:none;padding:0;border-radius:0}
+.ab-note{display:flex;align-items:center;gap:14px;margin-top:32px;font-size:12px;font-weight:500;letter-spacing:.06em;color:#8A8E86}
+.ab-note i{width:24px;height:1.5px;background:#B9CB6A}
+.ab-list{list-style:none;border-top:1px solid rgba(18,18,18,.1)}
+.ab-list li{display:grid;grid-template-columns:56px 1fr;padding:30px 0 32px;border-bottom:1px solid rgba(18,18,18,.1)}
+.ab-list .n{font-size:12px;font-weight:600;letter-spacing:.12em;color:#9DA19A;padding-top:5px}
+.ab-list h3{font-size:clamp(18px,1.45vw,21px);font-weight:600;letter-spacing:-.01em;color:#14161B;margin-bottom:10px}
+.ab-list p{font-size:15px;line-height:1.6;color:#6B6F78;max-width:52ch}
+@media(min-width:900px){.about{padding:120px 48px 96px}.ab-grid{grid-template-columns:1fr 1.12fr;gap:7vw;align-items:center}}
+@media(min-width:900px){.ab-left{margin-top:-62px}}
+html[lang="zh"] .ab-h{letter-spacing:0;line-height:1.25;max-width:10em}
+html[lang="zh"] .ab-tag{letter-spacing:.12em}
+</style>
+<section class="about" id="about">
+  <div class="mist a1" aria-hidden="true"></div><div class="mist a2" aria-hidden="true"></div><div class="mist a3" aria-hidden="true"></div>
+  <div class="ab-grid">
+    <div class="ab-left">
+      <div class="fade-in" data-delay="0"><span class="ab-tag"><i></i><span class="ab-tag-t">About me</span></span></div>
+      <h2 class="ab-h" id="aboutText">I Turn Emerging AI Into Products People Renew.</h2>
+    </div>
+    <ul class="ab-list">
+      <li class="fade-in" data-delay="100"><span class="n">01</span><div><h3>Product Strategy &amp; UI/UX</h3><p>Took a 0-to-1 product from user research to paid conversions in <span class="hl">3 months</span>.</p></div></li>
+      <li class="fade-in" data-delay="200"><span class="n">02</span><div><h3>Agent Workflows &amp; AI Evals</h3><p>Built <span class="hl">multi-step</span> agent workflows with user-in-the-loop controls and evals.</p></div></li>
+      <li class="fade-in" data-delay="300"><span class="n">03</span><div><h3>Monetization &amp; Growth Strategy</h3><p>INSEAD MBA and <span class="hl">6 years</span> in strategy consulting across China, the US, and Europe, driving <span class="hl">$1M</span> in new annual revenue.</p></div></li>
+    </ul>
+  </div>
+</section>
+
+<!-- 4. PROJECTS -->
+<style>
+.projects{position:relative;z-index:10;background:var(--bg);padding:96px 20px 120px}
+.projects .mist.p1{width:50vw;height:50vw;max-width:700px;max-height:700px;background:var(--blue);top:8%;right:-15%;opacity:.55}
+.projects .mist.p2{width:40vw;height:40vw;max-width:560px;max-height:560px;background:var(--mint);top:48%;left:-15%;opacity:.6}
+.pj-head{max-width:1240px;margin:0 auto 48px;position:relative;z-index:2}
+.pj-head .ab-tag{margin-bottom:22px}
+.pj-title{font-weight:600;letter-spacing:-.03em;line-height:1.1;color:#3A4660;font-size:clamp(32px,3.3vw,50px)}
+.pj-title .ser{font-family:'Instrument Serif',Georgia,serif;font-style:italic;font-weight:400;color:#6A7A34;font-size:1.14em}
+.pj-sub{display:flex;align-items:center;gap:14px;font-size:12px;font-weight:600;letter-spacing:.22em;text-transform:uppercase;color:#7A8650;margin:0 auto 20px;max-width:1240px;position:relative;z-index:2}
+.pj-sub i{width:36px;height:1.5px;background:#B9CB6A}
+.cards{max-width:1240px;margin:0 auto;position:relative;z-index:2}
+.cwrap{height:88vh;position:sticky;top:96px}
+.cwrap:last-child{height:auto;padding-bottom:8px}
+.cwrap:nth-child(2) .card{top:28px}
+.card{border-radius:36px;background:rgba(255,255,255,.78);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);border:1px solid rgba(255,255,255,.95);box-shadow:0 1px 0 var(--line),0 30px 80px rgba(60,80,120,.12);padding:22px;transform-origin:top center;will-change:transform;position:relative;display:grid;gap:22px}
+.c-txt{display:flex;flex-direction:column;padding:6px 4px}
+.c-top{display:flex;align-items:center;gap:12px;margin-bottom:18px}
+.c-num{font-size:12px;font-weight:600;letter-spacing:.12em;color:#9DA19A}
+.c-tag{display:inline-flex;padding:5px 12px;border-radius:999px;background:rgba(230,245,163,.6);border:1px solid rgba(185,203,106,.45);font-size:11.5px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:#4E5A22}
+.c-name{font-weight:600;letter-spacing:-.025em;font-size:clamp(28px,2.6vw,40px);color:#14161B;line-height:1.05}
+.c-role{font-size:13px;color:#8A8E86;margin-top:8px;font-weight:500}
+.c-line{font-size:clamp(15px,1.15vw,17px);line-height:1.6;color:#5C6069;margin-top:16px;max-width:44ch}
+.c-pts{list-style:none;margin-top:18px;display:flex;flex-direction:column;gap:10px}
+.c-pts li{position:relative;padding-left:18px;font-size:14px;line-height:1.55;color:#6B6F78}
+.c-pts li::before{content:"";position:absolute;left:0;top:.62em;width:7px;height:7px;border-radius:50%;background:#B9CB6A}
+.c-met{display:flex;gap:28px;margin-top:auto;padding-top:22px}
+.c-met b{display:block;font-size:clamp(20px,1.7vw,26px);font-weight:500;letter-spacing:-.02em;color:#7A8650}
+.c-met span{display:block;font-size:10.5px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:#8A8E86;margin-top:6px}
+.c-ctas{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}
+.c-case{display:inline-flex;align-items:center;gap:8px;font-size:14px;font-weight:500;color:#fff;background:#14161B;padding:9px 18px;border-radius:999px;transition:transform .2s}
+.c-case:hover{transform:translateY(-2px)}
+.c-link{align-self:flex-start;display:inline-flex;align-items:center;gap:8px;font-size:14px;font-weight:500;color:#14161B;padding:9px 16px;border-radius:999px;border:1px solid rgba(18,18,18,.14);transition:background .2s}
+.c-link:hover{background:#14161B;color:#fff}
+.c-vis{border-radius:24px;overflow:hidden;background:#EEF2F7;min-height:240px;position:relative}
+.c-vis img{width:100%;height:100%;object-fit:cover;display:block}
+.cv-gif{background:#fff}.cv-gif img{object-fit:contain;object-position:center}
+/* ProSlides placeholder visual */
+.ps-mock{position:absolute;inset:0;background:radial-gradient(90% 80% at 100% 0%,#DCE6F7 0%,transparent 60%),radial-gradient(80% 80% at 0% 100%,#E2F2EA 0%,transparent 60%),#F5F7FA;display:flex;align-items:center;justify-content:center;padding:28px}
+.ps-win{width:100%;max-width:560px;background:#fff;border-radius:16px;box-shadow:0 20px 60px rgba(60,80,120,.16);overflow:hidden}
+.ps-bar{display:flex;gap:6px;padding:12px 14px;border-bottom:1px solid #EEF0F3}
+.ps-bar i{width:9px;height:9px;border-radius:50%;background:#E3E5EA}
+.ps-body{padding:18px;display:grid;gap:10px}
+.ps-step{display:flex;align-items:center;gap:12px;padding:12px 14px;border-radius:12px;background:#F7F8FA;font-size:14px;color:#3A4660;font-weight:500}
+.ps-step b{font-size:11px;letter-spacing:.1em;color:#9DA19A;font-weight:600}
+.ps-step.on{background:rgba(230,245,163,.55);color:#14161B}
+.ps-note{position:absolute;left:16px;bottom:14px;font-size:11px;letter-spacing:.06em;color:#9DA19A}
+/* strategy */
+.strategy{position:relative;z-index:11;margin-top:-48px;border-radius:48px 48px 0 0;background:linear-gradient(180deg,#EEF2F7 0%,#EEF5F2 100%);padding:96px 20px 120px;overflow:hidden;min-height:88vh;display:flex;align-items:center;box-shadow:0 -24px 60px rgba(60,80,120,.06)}
+.strategy .mist.s1{width:44vw;height:44vw;max-width:620px;max-height:620px;background:var(--lime);top:-18%;right:-12%;opacity:.35}
+.strategy .mist.s2{width:40vw;height:40vw;max-width:560px;max-height:560px;background:#fff;bottom:-20%;left:-10%;opacity:.7}
+.strategy .st{background:rgba(255,255,255,.82)}
+@media(min-width:900px){.strategy{margin-top:-60px;border-radius:60px 60px 0 0;padding:140px 48px 160px}}
+.st-wrap{width:100%;max-width:1240px;margin:0 auto;position:relative;z-index:2}
+.st-grid{display:grid;gap:14px}
+.st{border-radius:24px;background:rgba(255,255,255,.7);border:1px solid rgba(18,18,18,.07);padding:24px 24px 22px;display:flex;flex-direction:column;backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)}
+.st-k{font-size:11.5px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:#7A8650}
+.st h4{font-size:19px;font-weight:600;letter-spacing:-.01em;color:#14161B;margin-top:10px}
+.st-at{font-size:13px;color:#8A8E86;margin-top:4px}
+.st p{font-size:14px;line-height:1.6;color:#6B6F78;margin-top:6px}
+.st .st-why{font-size:15px;line-height:1.55;color:#3A4660;margin-top:10px;font-weight:500}
+.st-ap{margin-top:18px;padding-top:16px;border-top:1px solid rgba(18,18,18,.08)}
+.st-al{display:block;font-size:10.5px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:#9DA19A;margin-bottom:6px}
+.st-ap .st-at{margin-top:0;color:#14161B;font-weight:500}
+html[lang="zh"] .st-al{letter-spacing:.06em}
+.st-n{margin-top:auto;padding-top:18px;font-size:22px;font-weight:500;letter-spacing:-.02em;color:#7A8650}
+.st-n span{display:block;font-size:10.5px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:#8A8E86;margin-top:5px}
+@media(min-width:900px){.projects{padding:128px 48px 160px}.cwrap{top:110px}.card{grid-template-columns:5fr 7fr;padding:28px;height:min(560px,calc(100vh - 130px))}.c-txt{padding:10px 8px}.st-grid{grid-template-columns:repeat(3,1fr)}}
+@media(max-width:899px){.cwrap{height:auto;position:relative;top:0;margin-bottom:16px}.card{transform:none!important}.c-vis{aspect-ratio:16/10}.c-vis:has(.ps-mock){aspect-ratio:auto}.c-vis .ps-mock{position:relative;padding:18px}}
+html[lang="zh"] .pj-title{letter-spacing:0;line-height:1.25}
+html[lang="zh"] .pj-title .ser{font-family:inherit;font-style:normal;font-weight:600;font-size:1em}
+.cv-video{background:#F4F4F7;display:flex;align-items:center;justify-content:center}
+.cv-video video{width:100%;height:100%;object-fit:contain;display:block}
+html[lang="zh"] .c-met span,html[lang="zh"] .st-n span,html[lang="zh"] .c-tag,html[lang="zh"] .st-k,html[lang="zh"] .pj-sub{letter-spacing:.06em}
+</style>
+<section class="projects" id="projects">
+  <div class="mist p1" aria-hidden="true"></div><div class="mist p2" aria-hidden="true"></div>
+  <div class="pj-head">
+    <div class="fade-in"><span class="ab-tag"><i></i><span data-en="Product building" data-zh="产品项目">Product building</span></span></div>
+    <h2 class="pj-title fade-in" data-delay="100" data-en="&lt;span class=&quot;ser&quot;&gt;End-to-End&lt;/span&gt; AI Product Building" data-zh="端到端的 &lt;span class=&quot;ser&quot;&gt;AI 产品&lt;/span&gt;打造"><span class="ser">End-to-End</span> AI Product Building</h2>
+  </div>
+  <div class="cards" id="cards">
+    <div class="cwrap"><article class="card">
+      <div class="c-txt">
+        <div class="c-top"><span class="c-num">01</span><span class="c-tag" data-en="AI productivity agent" data-zh="AI 效率 Agent">AI productivity agent</span></div>
+        <h3 class="c-name"><a href="proslides.html">ProSlides</a></h3>
+        <div class="c-role" data-en="Product Lead · 2026 – Present" data-zh="产品负责人 · 2026 至今">Product Lead · 2026 – Present</div>
+        <p class="c-line" data-en="An AI presentation workspace for visually rich, editable decks, without generic templates or AI slop." data-zh="AI 演示文稿工作台：视觉出众、可继续编辑，告别千篇一律的模板和 AI 味。">An AI presentation workspace for visually rich, editable decks, without generic templates or AI slop.</p>
+        <ul class="c-pts">
+          <li data-en="Human-in-the-loop flow locks narrative and visuals upfront" data-zh="人机协同，先锁定叙事和视觉方向">Human-in-the-loop flow locks narrative and visuals upfront</li>
+          <li data-en="Agent-led workspace pairs chat with direct canvas editing" data-zh="Agent 主导的工作台：对话修改与画布直接编辑无缝结合">Agent-led workspace pairs chat with direct canvas editing</li>
+          <li data-en="Image-to-editable slides stand apart from report-style AI decks" data-zh="图片转可编辑幻灯片，视觉表现远超报告式的 AI PPT">Image-to-editable slides stand apart from report-style AI decks</li>
+          <li data-en="Rubric evals, traces and tracking pinpoint failure modes" data-zh="评分评测、trace 复盘和埋点追踪，精准定位问题">Rubric evals, traces and tracking pinpoint failure modes</li>
+        </ul>
+        <div class="c-met"><div><b>3 mo</b><span data-en="0→1 idea to launch" data-zh="0→1 从构想到上线">0→1 idea to launch</span></div><div><b>CN &amp; US</b><span data-en="Paying users" data-zh="付费用户">Paying users</span></div></div>
+        <div class="c-ctas"><a class="c-case" href="proslides.html"><span data-en="Read case study" data-zh="查看项目详情">Read case study</span> →</a></div>
+      </div>
+      <div class="c-vis cv-gif"><img src="assets/proslides-flow.webp" alt="ProSlides product flow: from a prompt to an editable deck" loading="lazy"></div>
+    </article></div>
+    <div class="cwrap"><article class="card">
+      <div class="c-txt">
+        <div class="c-top"><span class="c-num">02</span><span class="c-tag" data-en="AI-native social agent" data-zh="AI 原生社交 Agent">AI-native social agent</span></div>
+        <h3 class="c-name"><a href="dites.html">DITES</a></h3>
+        <div class="c-role" data-en="Builder · AI Hackathon House" data-zh="独立构建 · AI Hackathon House">Builder · AI Hackathon House</div>
+        <p class="c-line" data-en="A ChatGPT dating agent that drops curated matches every Sunday, each with an imagined first date." data-zh="ChatGPT 里的约会 Agent：每周日推送精选对象，每人配一段想象中的初次约会。">A ChatGPT dating agent that drops curated matches every Sunday, each with an imagined first date.</p>
+        <ul class="c-pts">
+          <li data-en="Pick once a week instead of swiping every day" data-zh="每周认真选一次，不用天天刷">Pick once a week instead of swiping every day</li>
+          <li data-en="Ask ChatGPT for deeper context and compatibility on any match" data-zh="对任何人都可以问 ChatGPT，深入了解背景和契合度">Ask ChatGPT for deeper context and compatibility on any match</li>
+          <li data-en="Imagined date scenes preview the chemistry upfront" data-zh="先看想象中的约会场景，提前感受化学反应">Imagined date scenes preview the chemistry upfront</li>
+          <li data-en="AI sets the time and place; people just show up" data-zh="时间地点由 AI 安排，人只管赴约">AI sets the time and place; people just show up</li>
+        </ul>
+        <div class="c-met"><div><b>Top 3</b><span data-en="Out of 40 teams" data-zh="40 支队伍中">Out of 40 teams</span></div><div><b>10 hrs</b><span data-en="Idea to live prototype" data-zh="从构想到可用原型">Idea to live prototype</span></div></div>
+        <div class="c-ctas"><a class="c-case" href="dites.html"><span data-en="Read case study" data-zh="查看项目详情">Read case study</span> →</a></div>
+      </div>
+      <div class="c-vis cv-video"><video src="assets/dites-flow.mp4" poster="assets/dites-flow-poster.jpg" autoplay muted loop playsinline preload="metadata" aria-label="DITES product flow in ChatGPT"></video></div>
+    </article></div>
+  </div>
+</section>
+
+<!-- 5. STRATEGY -->
+<section class="strategy" id="strategy">
+  <div class="mist s1" aria-hidden="true"></div><div class="mist s2" aria-hidden="true"></div>
+  <div class="st-wrap">
+    <div class="pj-head" style="margin-bottom:36px">
+      <div class="fade-in"><span class="ab-tag"><i></i><span data-en="Business strategy" data-zh="商业战略">Business strategy</span></span></div>
+      <h2 class="pj-title fade-in" data-delay="100" data-en="Turning AI Products Into &lt;span class=&quot;ser&quot;&gt;Real Businesses&lt;/span&gt;" data-zh="把 AI 产品做成&lt;span class=&quot;ser&quot;&gt;真正的生意&lt;/span&gt;">Turning AI Products Into <span class="ser">Real Businesses</span></h2>
+    </div>
+    <div class="st-grid">
+      <div class="st fade-in" data-delay="0"><span class="st-k" data-en="Monetization" data-zh="商业化">Monetization</span><h4 data-en="Value-based pricing" data-zh="价值定价">Value-based pricing</h4><p class="st-why" data-en="Price on the value customers see, not on cost." data-zh="按客户感知到的价值定价，而不是按成本。">Price on the value customers see, not on cost.</p><div class="st-ap"><span class="st-al" data-en="Applied at" data-zh="实践">Applied at</span><div class="st-at">Simon-Kucher &amp; Partners · 2020 – 2021</div><p data-en="Repriced 60 key FAW-Volkswagen spare parts with value-driver analysis and regression models." data-zh="为一汽-大众重新定价 60 个关键零部件，运用价值驱动分析与回归模型。">Repriced 60 key FAW-Volkswagen spare parts with value-driver analysis and regression models.</p></div><div class="st-n">$4M<span data-en="Projected annual uplift" data-zh="预计年收入提升">Projected annual uplift</span></div></div>
+      <div class="st fade-in" data-delay="100"><span class="st-k" data-en="Strategy" data-zh="战略">Strategy</span><h4 data-en="Market prioritization" data-zh="市场优先级">Market prioritization</h4><p class="st-why" data-en="Weigh how attractive a market is against your ability to win there, then choose where to play." data-zh="先比较市场吸引力和自身胜算，再决定进入哪里。">Weigh how attractive a market is against your ability to win there, then choose where to play.</p><div class="st-ap"><span class="st-al" data-en="Applied at" data-zh="实践">Applied at</span><div class="st-at">Advancy · 2021 – 2022</div><p data-en="Due diligence and China entry strategy for global consumer and B2B brands." data-zh="为全球消费与 B2B 品牌做尽职调查和中国市场进入策略。">Due diligence and China entry strategy for global consumer and B2B brands.</p></div><div class="st-n">7<span data-en="Countries prioritized" data-zh="个优先市场">Countries prioritized</span></div></div>
+      <div class="st fade-in" data-delay="200"><span class="st-k" data-en="Venture building" data-zh="业务孵化">Venture building</span><h4 data-en="Pilot, then scale" data-zh="先试点，再放大">Pilot, then scale</h4><p class="st-why" data-en="Prove a business model in a small pilot before putting real money behind it." data-zh="先用小范围试点验证商业模式，再投入真金白银。">Prove a business model in a small pilot before putting real money behind it.</p><div class="st-ap"><span class="st-al" data-en="Applied at" data-zh="实践">Applied at</span><div class="st-at">Wellnice · 2022 – 2024</div><p data-en="Piloted a new trade-in model and led delivery across 10 key aftermarket accounts." data-zh="试点全新的以旧换新模式，并带领团队服务 10 个核心客户。">Piloted a new trade-in model and led delivery across 10 key aftermarket accounts.</p></div><div class="st-n">$1M<span data-en="New annual revenue" data-zh="新增年收入">New annual revenue</span></div></div>
+    </div>
+  </div>
+</section>
+
+
+</main>
+
+<script>
+{
+  // ---- content ----
+  const pad = i => String(i + 1).padStart(2, '0');
+
+  // ---- render ----
+
+
+  const NC = document.querySelectorAll('#cards .card').length;
+
+  // about text: [brackets] mark highlighted phrases; split into characters (grouped by word in English)
+  const at = document.getElementById('aboutText');
+  const ABOUT_EN = 'I Turn Emerging AI Into Products People {Renew.}';
+  let chars = [];
+  const wordHtml = w => `<span class="w">${[...w].map(c => `<span class="c">${c}</span>`).join('')}</span>`;
+  function buildAbout(raw, zh) {
+    const parts = raw.split(/(\[[^\]]+\])/);
+    const seg = t => zh ? [...t].map(c => `<span class="c">${c}</span>`).join('') : t.split(' ').map(w => w ? wordHtml(w) : '').join(' ');
+    at.innerHTML = raw.split('\n').map(para => para.split(/(\[[^\]]+\]|\{[^}]+\})/).map(p => p.startsWith('[') ? `<span class="hl">${seg(p.slice(1, -1))}</span>` : p.startsWith('{') ? `<span class="ser">${seg(p.slice(1, -1))}</span>` : seg(p)).join('')).join('<span class="pbr"></span>');
+    chars = [...at.querySelectorAll('.c')];
+  }
+  buildAbout(ABOUT_EN, false);
+
+  // fit the hero name to one line across the screen
+  const name = document.getElementById('heroName');
+  function fitName() {
+    if (!name) return;
+    name.style.fontSize = '100px';
+    const w = name.parentElement.clientWidth * .97;
+    name.style.fontSize = (100 * w / name.getBoundingClientRect().width) + 'px';
+  }
+  fitName();
+  document.fonts && document.fonts.ready.then(fitName);
+  addEventListener('resize', fitName);
+
+  // ---- FadeIn ----
+  const fadeObs = new IntersectionObserver(es => {
+    for (const e of es) if (e.isIntersecting) {
+      const el = e.target, d = +(el.dataset.delay || 0), dur = +(el.dataset.dur || 700);
+      el.style.transition = `opacity ${dur}ms cubic-bezier(.25,.1,.25,1) ${d}ms, transform ${dur}ms cubic-bezier(.25,.1,.25,1) ${d}ms`;
+      el.classList.add('in'); fadeObs.unobserve(el);
+    }
+  }, {rootMargin: '50px', threshold: 0});
+  document.querySelectorAll('.fade-in').forEach(el => fadeObs.observe(el));
+
+  // ---- scroll-driven bits ----
+  const cardsEl = document.getElementById('cards'), cards = [...document.querySelectorAll('.card')];
+  const clamp01 = x => Math.max(0, Math.min(1, x));
+  let ticking = false;
+  function onScroll() {
+    ticking = false;
+    const vh = innerHeight;
+    const r = at.getBoundingClientRect();
+    const p = clamp01((vh * .98 - r.top) / (vh * .3));
+    const n = chars.length;
+    for (let i = 0; i < n; i++) chars[i].style.opacity = .18 + .82 * clamp01((p - i / n) * n);
+    const cr = cardsEl.getBoundingClientRect();
+    const prog = clamp01(-cr.top / Math.max(1, cr.height - vh));
+    if (innerWidth >= 900) cards.forEach((c, i) => {
+      const target = 1 - (NC - 1 - i) * 0.03, start = i / NC;
+      const k = clamp01((prog - start) / (1 - start));
+      c.style.transform = `scale(${1 + (target - 1) * k})`;
+    });
+  }
+  addEventListener('scroll', () => { if (!ticking) { ticking = true; requestAnimationFrame(onScroll); } }, {passive: true});
+  addEventListener('resize', onScroll);
+  onScroll();
+
+  // ---- language switch (EN / 中) ----
+  const ABOUT_ZH = '把前沿 AI 做成用户愿意{续费}的产品。';
+  const T = {
+    '.links a[href="#about"]': ['About', '关于'],
+    '.links a[href="#projects"]': ['Products', '产品'],
+    '.links a[href="#strategy"]': ['Strategy', '战略'],
+    '.eyebrow': ['<i></i>AI Product Lead', '<i></i>AI 产品负责人'],
+    '.hsub': ['Driving <b>0&#8209;to&#8209;1</b> impact with product &amp; strategy rigor.', '以产品与战略的严谨，驱动<b>从 0 到 1</b>的业务成果。'],
+    '.stats>div:nth-child(1) span': ['Agent, idea to launch', 'Agent 从构想到上线'],
+    '.stats>div:nth-child(2) span': ['New annual revenue', '新增年收入'],
+    '.stats>div:nth-child(3) b': ['6 yrs', '6 年'],
+    '.stats>div:nth-child(3) span': ['In business strategy', '商业战略经验'],
+    '.ab-tag-t': ['About me', '关于我'],
+    '.ab-list li:nth-child(1) h3': ['Product Strategy &amp; UI/UX', '产品战略与 UI/UX'],
+    '.ab-list li:nth-child(1) p': ['Took a 0-to-1 product from user research to paid conversions in <span class="hl">3 months</span>.', '<span class="hl">3 个月</span>内完成从用户研究到付费转化的 0 到 1。'],
+    '.ab-list li:nth-child(2) h3': ['Agent Workflows &amp; AI Evals', 'Agent 工作流与 AI 评测'],
+    '.ab-list li:nth-child(2) p': ['Built <span class="hl">multi-step</span> agent workflows with user-in-the-loop controls and evals.', '搭建<span class="hl">多步骤</span> Agent 工作流，配合用户介入控制与输出评测。'],
+    '.ab-list li:nth-child(3) h3': ['Monetization &amp; Growth Strategy', '商业化与增长战略'],
+    '.ab-list li:nth-child(3) p': ['INSEAD MBA and <span class="hl">6 years</span> in strategy consulting across China, the US, and Europe, driving <span class="hl">$1M</span> in new annual revenue.', 'INSEAD MBA 与 <span class="hl">6 年</span>战略咨询经验，覆盖中国、美国和欧洲市场，带来 <span class="hl">100 万美元</span>新增年收入。'],
+  };
+  let lang = 'en';
+  function setLang(l, first) {
+    if (l === lang && !first) return;
+    lang = l; const zh = l === 'zh', k = zh ? 1 : 0;
+    document.documentElement.lang = zh ? 'zh' : 'en';
+    for (const sel in T) document.querySelectorAll(sel).forEach(el => { el.innerHTML = T[sel][k]; });
+    document.querySelectorAll('[data-zh]').forEach(el => { el.innerHTML = zh ? el.dataset.zh : el.dataset.en; });
+    buildAbout(zh ? ABOUT_ZH : ABOUT_EN, zh);
+    document.querySelectorAll('.lang button').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.lang === l)));
+    try { localStorage.setItem('kq-lang', l); } catch (e) {}
+    onScroll();
+  }
+  document.querySelectorAll('.lang button').forEach(b => b.addEventListener('click', () => setLang(b.dataset.lang)));
+
+  let saved = null; try { saved = localStorage.getItem('kq-lang'); } catch (e) {}
+  if (saved === 'zh') setLang('zh', true);
+}
+</script>
+
+<script src="assets/face-data.js"></script>
+<script src="assets/portrait.js"></script>
+</body>
+</html>
