@@ -282,11 +282,11 @@ html[lang="zh"] .c-met span,html[lang="zh"] .st-n span,html[lang="zh"] .c-tag,ht
         <div class="c-role" data-en="Product Lead · Pixeland · 2026 – Present" data-zh="产品负责人 · Pixeland · 2026 至今">Product Lead · Pixeland · 2026 – Present</div>
         <p class="c-line" data-en="An AI slide agent for educators: striking, accurate and editable decks, without AI slop." data-zh="面向教培用户的 AI PPT Agent：视觉出众、内容精准、可继续编辑，告别 AI 味。">An AI slide agent for educators: striking, accurate and editable decks, without AI slop.</p>
         <ul class="c-pts">
-          <li data-en="Intent cards lock plan, outline and style upfront" data-zh="意图确认卡片，生成前锁定规划与风格">Intent cards lock plan, outline and style upfront</li>
-          <li data-en="Switch between chat and direct editing any time" data-zh="对话和手动编辑随时切换，用户始终掌控">Switch between chat and direct editing any time</li>
-          <li data-en="Image-to-editable slides: striking and accurate" data-zh="图转可编辑，视觉惊艳、内容精准">Image-to-editable slides: striking and accurate</li>
-          <li data-en="Weekly session reviews lifted task completion 18%" data-zh="每周复盘会话，任务完成率提升 18%">Weekly session reviews lifted task completion 18%</li>
-        </ul>
+          <li data-en="Reinvented generation around users’ real pain points" data-zh="围绕用户真实痛点，创新 AI 生成方式">Reinvented generation around users’ real pain points</li>
+          <li data-en="A guided, human-in-the-loop creative flow" data-zh="人机协同、引导式的创作流程">A guided, human-in-the-loop creative flow</li>
+          <li data-en="Seamless switch between agent chat and manual edits" data-zh="智能体对话与手动操作无缝衔接">Seamless switch between agent chat and manual edits</li>
+          <li data-en="UI/UX and agent: tasteful, personable, fast, detailed" data-zh="UI/UX 与 Agent：有审美、有性格、高效、零门槛、重细节">UI/UX and agent: tasteful, personable, fast, effortless</li>
+          </ul>
         <div class="c-met"><div><b>3 mo</b><span data-en="0→1 to public launch" data-zh="0→1 到公开上线">0→1 to public launch</span></div><div><b>12%</b><span data-en="Paid rate, 3× benchmark" data-zh="付费率，市场基准 3 倍">Paid rate, 3× benchmark</span></div></div>
         <div class="c-ctas"><a class="c-case" href="proslides.html"><span data-en="Read case study" data-zh="查看项目详情">Read case study</span> →</a></div>
       </div>
@@ -408,7 +408,7 @@ html[lang="zh"] .c-met span,html[lang="zh"] .st-n span,html[lang="zh"] .c-tag,ht
   document.querySelectorAll('.lang button').forEach(b => b.addEventListener('click', () => setLang(b.dataset.lang)));
 
   let saved = null; try { saved = localStorage.getItem('kq-ai-lang'); } catch (e) {}
-  if (saved === 'zh') setLang('zh', true);
+  if (saved !== 'en') setLang('zh', true);
 }
 </script>
 
