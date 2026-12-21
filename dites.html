@@ -6,34 +6,225 @@
 <title>DITES · Kimberly Qian</title>
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@300;400;500;600;700&family=Instrument+Serif:ital@1&display=swap" rel="stylesheet" />
+<link href="https://fonts.googleapis.com/css2?family=Figtree:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&family=Instrument+Serif:ital@1&display=swap" rel="stylesheet" />
 <link rel="stylesheet" href="assets/case.css" />
+<style>
+.cs-sub{font-size:14px;line-height:1.5;color:var(--mute);margin-top:4px}
+@media(max-width:899px){.cs-h{flex-wrap:wrap}.cs-sub{flex-basis:100%;margin-top:-6px}}
+.dt-fs{display:grid;gap:18px}
+.dt-f{display:grid;gap:20px;align-items:center;background:rgba(255,255,255,.8);border:1px solid rgba(18,18,18,.07);border-radius:24px;padding:24px}
+@media(min-width:900px){.dt-f{grid-template-columns:5fr 6fr;gap:32px;padding:28px}}
+.dt-n{font-size:12px;font-weight:600;letter-spacing:.12em;color:#9DA19A;margin-right:10px}
+.dt-tag{font-style:normal;display:inline-flex;font-size:12px;font-weight:600;padding:4px 11px;border-radius:999px;background:rgba(230,245,163,.6);border:1px solid rgba(185,203,106,.45);color:#4E5A22}
+.dt-t h3{font-size:clamp(19px,1.6vw,23px);font-weight:600;letter-spacing:-.01em;margin-top:14px;line-height:1.35}
+.dt-t p{font-size:15.5px;line-height:1.7;color:var(--soft);margin-top:10px}
+.dt-vis{border-radius:18px;overflow:hidden;background:#fff;border:1px solid var(--line)}
+.dt-vis img{width:100%;display:block}
+.dt-vis.two{display:grid;grid-template-columns:1fr 1fr;gap:1px;background:var(--line)}
+.dt-vis.two img{height:100%;object-fit:cover;object-position:top left;background:#fff}
+.dt-chat{padding:28px;background:linear-gradient(135deg,#F4EEFD,#EAF3FB)}
+.dt-gpt{display:flex;align-items:center;gap:10px;font-size:15px}
+.dt-gpt span{font-weight:600;color:#7C3AED;background:#fff;padding:4px 12px;border-radius:999px}
+.dt-chat p{font-size:15px;line-height:1.6;color:var(--slate);margin-top:14px}
+.ps-k{display:inline-flex;font-size:13px;font-weight:700;letter-spacing:.1em;color:#fff;background:var(--ink);padding:6px 14px;border-radius:999px}
+.dt-d+.dt-d{margin-top:44px}
+.dt-d>p{font-size:clamp(16px,1.2vw,18px);line-height:1.7;color:var(--body);max-width:62ch;margin:14px 0 20px}
+.dt-logo{border-radius:20px;overflow:hidden;border:1px solid var(--line);max-width:720px}
+.dt-logo img{width:100%;display:block}
+.ps-grid{display:grid;gap:16px;grid-template-columns:repeat(3,minmax(0,1fr))}
+@media(max-width:760px){.ps-grid{grid-template-columns:1fr}}
+.ps-fig figcaption{font-size:14px;line-height:1.55;color:var(--soft);margin-top:10px}
+.ps-ph{position:relative;border-radius:18px;border:1.5px dashed rgba(122,134,80,.45);background:repeating-linear-gradient(135deg,rgba(230,245,163,.22) 0 14px,rgba(255,255,255,.5) 14px 28px);display:flex;align-items:center;justify-content:center;flex-direction:column;gap:6px;color:#7A8650}
+.ps-ph span{font-size:12px;font-weight:700;letter-spacing:.1em;background:#fff;border-radius:999px;padding:3px 10px}
+.ps-ph em{font-style:normal;font-size:13px;color:var(--mute)}
+</style>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;500;700&family=Noto+Serif+SC:wght@400;600&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="assets/zh.css" />
+<style>
+.id-lead{font-size:clamp(22px,2.1vw,30px);font-weight:600;letter-spacing:-.015em;line-height:1.3;color:var(--slate);max-width:26ch}
+html[lang="zh"] .id-lead{max-width:20em}
+.id-grid{display:grid;gap:16px;margin-top:28px;position:relative}
+@media(min-width:900px){.id-grid{grid-template-columns:1fr 1.25fr;gap:18px}}
+.id-col{border-radius:24px;padding:24px;display:flex;flex-direction:column}
+.id-old{background:rgba(255,255,255,.6);border:1px solid rgba(18,18,18,.07)}
+.id-new{background:#14161B;color:#fff;box-shadow:0 30px 70px rgba(20,22,27,.18)}
+.id-k{font-size:12px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--mute)}
+.id-new .id-k{color:#B9CB6A}
+.id-col h3{font-size:20px;font-weight:600;margin-top:8px;letter-spacing:-.01em}
+.id-logos{display:grid;gap:10px;margin-top:18px}
+.id-app{display:grid;grid-template-columns:auto 1fr;gap:14px;align-items:center;padding:12px;border-radius:16px;background:#fff;border:1px solid rgba(18,18,18,.06)}
+.id-new .id-app{background:rgba(255,255,255,.06);border-color:rgba(255,255,255,.1)}
+.id-logo{width:96px;height:44px;border-radius:12px;display:grid;place-items:center;font-weight:700;font-size:15px;letter-spacing:-.01em}
+.id-app b{display:block;font-size:14px;font-weight:600}
+.id-app p{font-size:13px;line-height:1.5;color:var(--soft);margin-top:2px}
+.id-new .id-app p{color:#B6BAC2}
+.id-traits{display:flex;flex-wrap:wrap;gap:6px;margin-top:auto;padding-top:18px}
+.id-traits em{font-style:normal;font-size:12.5px;font-weight:500;padding:5px 11px;border-radius:999px;background:#EEF0F3;color:var(--soft)}
+.id-new .id-traits em{background:rgba(217,240,122,.16);color:#D9F07A}
+.id-bridge{margin-top:18px;border-radius:24px;padding:24px 26px;background:linear-gradient(120deg,rgba(230,245,163,.7),rgba(214,240,230,.7) 55%,rgba(217,228,247,.8));display:grid;gap:10px}
+.id-bridge .id-k{color:#4E5A22}
+.id-bridge p{font-size:clamp(16px,1.3vw,19px);line-height:1.6;color:var(--ink);font-weight:500}
+.id-note{font-size:12px;color:var(--mute);margin-top:10px}
+/* match ProSlides case design */
+@media(min-width:900px){.cs-sec.cs-full{grid-template-columns:1fr;gap:28px}.cs-full .cs-h{flex-direction:row;align-items:baseline;gap:16px}}
+.cs-hero.cs-hero-min{display:block!important;text-align:center;padding:56px 0 0!important}
+.cs-hero-min .cs-line,html[lang="zh"] .cs-hero-min .cs-line{font-family:'Instrument Serif','Noto Serif SC',serif!important;font-style:italic!important;font-weight:400!important;font-size:clamp(20px,1.75vw,25px)!important;line-height:1.65!important;color:#4A5160;margin:14px auto 0!important;max-width:32em;letter-spacing:.01em}
+.tr{display:flex;flex-direction:column;align-items:center;padding:24px 0 8px}
+.tr::before,.tr::after{content:"";width:1px;height:70px;background:linear-gradient(transparent,rgba(18,18,18,.18))}
+.tr::after{background:linear-gradient(rgba(18,18,18,.18),transparent)}
+.tr a{display:inline-flex;align-items:center;gap:12px;padding:12px 14px 12px 22px;border-radius:999px;background:#fff;border:1px solid rgba(18,18,18,.08);box-shadow:0 10px 30px rgba(60,80,120,.12);font-size:16px;font-weight:600;color:var(--ink);transition:transform .2s,box-shadow .2s}
+.tr a:hover{transform:translateY(-2px);box-shadow:0 14px 34px rgba(60,80,120,.18)}
+.tr a i{font-style:normal;font-size:12.5px;font-weight:600;color:#7A8650;letter-spacing:.06em}
+.tr a b{width:30px;height:30px;border-radius:50%;background:var(--ink);color:#fff;display:grid;place-items:center;font-size:14px}
+.cs-sec:has(+.tr){border-bottom:0}.tr+.cs-sec{padding-top:24px}
+.cs-hero-min+.tr{padding-top:8px}.cs-hero-min+.tr::before{height:44px}
+.cs-sec[id]{scroll-margin-top:80px}
+.tr+.cs-sec>.cs-h{display:none}
+/* ideation */
+.id-lead{font-size:clamp(19px,1.6vw,23px)!important;max-width:none!important;text-align:center;margin:0 auto}
+html[lang="zh"] .id-lead{max-width:none}
+/* features: like ProSlides cards */
+.dt-fs{gap:24px}
+.dt-f{border-radius:28px;background:rgba(255,255,255,.85);align-items:start}
+@media(min-width:900px){.dt-f{grid-template-columns:minmax(0,1fr) minmax(0,1.35fr);gap:40px;padding:34px 36px}}
+.dt-n{font-size:14px;font-weight:500;letter-spacing:.08em;color:var(--mute)}
+.dt-tag{font-size:12.5px;padding:4px 11px}
+.dt-t h3{font-size:clamp(19px,1.6vw,23px);margin-top:14px;letter-spacing:0}
+.dt-t p{font-size:14.5px;line-height:1.75;color:var(--slate);margin-top:12px}
+.dt-vis{border-radius:18px}
+/* design */
+.dt-d>p{font-size:14.5px;line-height:1.75;color:var(--slate);margin:12px 0 18px}
+.ux-head{display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin-bottom:22px}
+.ux-k{display:inline-flex;font-size:12.5px;font-weight:700;letter-spacing:.1em;color:#fff;background:var(--ink);padding:6px 14px;border-radius:999px}
+.ux-head h3{font-size:clamp(20px,1.8vw,26px);font-weight:600;letter-spacing:-.01em;color:var(--slate)}
+.ug{display:grid;gap:28px}
+@media(min-width:900px){.ug{grid-template-columns:minmax(0,1.55fr) minmax(0,1fr);gap:40px;align-items:start}.ug-gal{position:sticky;top:96px}}
+.ug-gal{min-width:0;overflow:hidden;background:rgba(255,255,255,.85);border:1px solid rgba(18,18,18,.07);border-radius:28px;padding:14px}
+.ug-frame{position:relative;aspect-ratio:16/10;background:#F4F5F7;border-radius:18px;overflow:hidden}
+.ug-frame img{position:absolute;inset:12px;width:calc(100% - 24px);height:calc(100% - 24px);object-fit:contain;opacity:0;transition:opacity .35s}
+.ug-frame img.on{opacity:1}
+.ug-nav{position:absolute;top:50%;transform:translateY(-50%);width:38px;height:38px;border-radius:50%;border:0;background:rgba(255,255,255,.92);box-shadow:0 4px 14px rgba(60,80,120,.15);font-size:22px;line-height:1;color:var(--ink);cursor:pointer}
+.ug-nav.prev{left:12px}.ug-nav.next{right:12px}
+.ug-cap{padding:14px 6px 4px;min-height:52px}
+.ug-cap p{display:none;font-size:14.5px;line-height:1.55;color:var(--slate)}
+.ug-cap p.on{display:block}
+.ug-cap b{font-weight:600;color:#7A8650;margin-right:10px}
+.ug-thumbs{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:8px;padding:8px 2px 2px}
+.ug-thumbs button{min-width:0;overflow:hidden;aspect-ratio:4/3;border-radius:10px;border:1.5px solid transparent;background:#F4F5F7;padding:4px;cursor:pointer;opacity:.6;transition:opacity .2s,border-color .2s}
+.ug-thumbs button.on,.ug-thumbs button:hover{opacity:1;border-color:#B9CB6A}
+.ug-thumbs img{width:100%;height:100%;object-fit:contain;border-radius:6px}
+.ug-blk+.ug-blk{margin-top:36px}
+.ug-blk .ux-head{margin-bottom:6px;padding-bottom:16px}
+.ug-blk h3{font-size:clamp(18px,1.5vw,21px);font-weight:600;letter-spacing:-.01em}
+.ug-list{list-style:none;display:grid;border-top:1px solid var(--line)}
+.ug-list li{display:grid;grid-template-columns:44px 1fr;align-items:baseline;padding:18px 0;border-bottom:1px solid var(--line)}
+.ug-list li:last-child{border-bottom:0}
+.ug-blk+.ug-blk .ux-k{background:var(--lime);color:#4E5A22}
+.ug-no{font-style:normal;font-size:13.5px;font-weight:600;letter-spacing:.06em;color:#7A8650}
+.ug-list li b{display:block;font-size:17px;font-weight:600;color:var(--ink)}
+.ug-list li span{display:block;font-size:15px;line-height:1.6;color:var(--mute);margin-top:5px}
+.ug{gap:24px}
+@media(min-width:900px){.ug{gap:36px}}
+.ug-blk+.ug-blk{margin-top:22px}
+.ug-blk .ux-head{padding-bottom:10px;margin-bottom:2px;gap:10px}
+.ug-blk h3{font-size:16px}
+.ug-blk .ux-k{font-size:11px;padding:4px 11px}
+.ug-list li{grid-template-columns:34px 1fr;padding:11px 0}
+.ug-no{font-size:12px}
+.ug-list li b{font-size:14.5px}
+.ug-list li span{font-size:13px;margin-top:2px;line-height:1.55}
+.ug-cap p{font-size:13.5px}
+.ug-blk .ux-k{background:var(--lime)!important;color:#4E5A22!important}
+/* ui-2.0 */
+.dt-logo2{display:grid;place-items:center;padding:36px;background:linear-gradient(135deg,#F6F1FF,#EAF4FF 60%,#E9F7F3);max-width:none}
+.dt-logo2 img{width:140px;height:auto}
+.dt-ui .ug-frame{aspect-ratio:5/4}
+.dt-ui .ug-thumbs{grid-template-columns:repeat(8,minmax(0,1fr))}
+.dt-ui .ug-thumbs button{aspect-ratio:1/1}
+.dt-ui .ug-blk .ux-k{background:var(--lime);color:#4E5A22}
+.ug-blk .ux-head{gap:10px;padding-bottom:10px;margin-bottom:2px}.ug-blk h3{font-size:16px}.ug-blk .ux-k{font-size:11px;padding:4px 11px}.ug-list li{grid-template-columns:34px 1fr;padding:11px 0}.ug-no{font-size:12px}.ug-list li b{font-size:14.5px}.ug-list li span{font-size:13px;margin-top:2px;line-height:1.55}.ug-cap p{font-size:13.5px}
+/* benchmark redesign */
+.id-grid{background:rgba(255,255,255,.82);border:1px solid rgba(18,18,18,.07);border-radius:28px;padding:10px;gap:0!important}
+@media(min-width:900px){.id-grid{grid-template-columns:1fr 1fr!important}.id-col+.id-col{border-left:1px solid var(--line)}}
+.id-col{background:none!important;border:0!important;box-shadow:none!important;color:inherit!important;padding:26px 30px}
+.id-col h3{font-size:17px;color:var(--ink)}
+.id-k{font-size:11px}
+.id-new .id-k{display:inline-flex;align-self:flex-start;background:var(--lime);color:#4E5A22;padding:3px 10px;border-radius:999px;letter-spacing:.1em}
+.id-old .id-k{padding:3px 0}
+.id-logos{gap:0;margin-top:14px}
+.id-app{background:none!important;border:0!important;border-radius:0;padding:13px 0;gap:14px}
+.id-app+.id-app{border-top:1px solid var(--line)!important}
+img.id-logo{width:40px;height:40px;border-radius:11px;object-fit:cover;box-shadow:0 0 0 1px rgba(18,18,18,.06)}
+.id-app b{font-size:14px;color:var(--ink)}
+.id-app p,.id-new .id-app p{font-size:13px;color:var(--mute)}
+.id-old .id-app{opacity:.85}
+.id-traits{padding-top:14px}
+.id-traits em,.id-new .id-traits em{background:#F1F2F4;color:var(--soft);font-size:12px}
+.id-new .id-traits em{background:rgba(230,245,163,.55);color:#4E5A22}
+.id-arrow{display:none}
+@media(min-width:900px){.id-arrow{display:grid;place-items:center;position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:34px;height:34px;border-radius:50%;background:#fff;border:1px solid var(--line);box-shadow:0 4px 14px rgba(60,80,120,.1);font-size:15px;color:#7A8650;z-index:1}}
+.dt-lgrid{display:grid;gap:14px}@media(min-width:900px){.dt-lgrid{grid-template-columns:1.6fr 1fr}}
+.dt-lshot{border-radius:20px;overflow:hidden;border:1px solid var(--line)}.dt-lshot img{width:100%;height:100%;object-fit:cover;display:block}
+.dt-lgrid .dt-logo2{margin:0;border-radius:20px}
+.tr a .tr-ic{width:18px;height:18px;color:#7A8650;flex:none;margin-right:-4px}
+p,li,td,th,h3,span,b{text-wrap-style:pretty}
+.id-lead,.cs-line{text-wrap-style:balance}
+html:not([lang="zh"]) .cs-hero-min .cs-line{font-family:'Figtree',sans-serif!important;font-style:normal!important;font-weight:400!important;font-size:clamp(17px,1.35vw,20px)!important;letter-spacing:0!important;color:var(--soft)!important}
+html:not([lang="zh"]) .id-lead{text-align:center;margin-left:auto!important;margin-right:auto!important;max-width:46ch!important}
+html:not([lang="zh"]) .cs-hero-min .cs-line{max-width:44em!important}
+.dt-lone{position:relative;max-width:980px}
+.dt-badge{position:absolute;top:18px;left:18px;width:76px;height:76px;border-radius:20px;background:rgba(255,255,255,.92);box-shadow:0 8px 24px rgba(80,70,160,.16);display:grid;place-items:center}
+.dt-badge img{width:48px;height:auto}
+html:not([lang="zh"]) .cs-hero-min .cs-line{font-style:italic!important}
+.dt-lone{max-width:none!important;aspect-ratio:2.1/1}
+.dt-lone>img{width:100%;height:100%;object-fit:cover;object-position:50% 52%}
+.dt-badge{width:56px!important;height:56px!important;border-radius:15px!important;top:16px!important;left:16px!important}
+.dt-badge img{width:34px!important}
+
+.cs-dd{position:relative;display:inline-flex}
+.cs-dd .dd-c{display:inline-block;margin-left:5px;font-size:9px;opacity:.7;transition:transform .2s}
+.cs-dd:hover .dd-c,.cs-dd:focus-within .dd-c{transform:rotate(180deg)}
+.cs-dd-m{position:absolute;top:calc(100% + 10px);left:50%;transform:translate(-50%,-4px);min-width:150px;padding:6px;border-radius:16px;background:rgba(255,255,255,.97);border:1px solid rgba(18,18,18,.06);box-shadow:0 14px 34px rgba(60,80,120,.16);display:grid;gap:2px;opacity:0;visibility:hidden;transition:opacity .18s,transform .18s,visibility .18s;z-index:60}
+.cs-dd-m::before{content:"";position:absolute;left:0;right:0;top:-12px;height:12px}
+.cs-dd:hover .cs-dd-m,.cs-dd:focus-within .cs-dd-m{opacity:1;visibility:visible;transform:translate(-50%,0)}
+.cs-dd-m a{display:block;padding:9px 14px;border-radius:11px;font-size:14px;font-weight:500;color:var(--ink);white-space:nowrap}
+.cs-dd-m a:hover{background:var(--lime)}
+</style>
 </head>
 <body>
 <div class="mist m1" aria-hidden="true"></div><div class="mist m2" aria-hidden="true"></div><div class="mist m3" aria-hidden="true"></div>
 <nav class="cs-nav">
   <a class="cs-back" href="index.html#projects">← <span data-en="All projects" data-zh="全部项目">All projects</span></a>
   <a class="cs-me" href="index.html">Kimberly Qian</a>
-  <div class="cs-nr"><a class="cs-nl" href="index.html#projects"><span data-en="Products" data-zh="产品">Products</span></a><a class="cs-nl" href="index.html#strategy"><span data-en="Strategy" data-zh="战略">Strategy</span></a><div class="lang" role="group" aria-label="Language"><button type="button" data-lang="en" aria-pressed="true">EN</button><i>/</i><button type="button" data-lang="zh" aria-pressed="false">中</button></div></div>
+  <div class="cs-nr"><div class="cs-dd"><a class="cs-nl" href="index.html#projects"><span data-en="Products" data-zh="产品">Products</span><span class="dd-c" aria-hidden="true">▾</span></a><div class="cs-dd-m"><a href="index.html#ps">ProSlides</a><a href="index.html#dt">DITES</a></div></div><a class="cs-nl" href="index.html#strategy"><span data-en="Strategy" data-zh="战略">Strategy</span></a><div class="lang" role="group" aria-label="Language"><button type="button" data-lang="en" aria-pressed="true">EN</button><i>/</i><button type="button" data-lang="zh" aria-pressed="false">中</button></div></div>
 </nav>
 <main class="cs">
-  <header class="cs-hero">
+  <header class="cs-hero cs-hero-min">
     <div class="cs-ht fade-in">
-      <span class="ab-tag"><i></i><span data-en="AI-native social agent" data-zh="AI 原生社交 Agent">AI-native social agent</span></span>
       <h1 class="cs-name">DITES</h1>
-      <p class="cs-line" data-en="Curated matches every Sunday, each with an &lt;span class=&quot;ser&quot;&gt;imagined first date&lt;/span&gt;." data-zh="每周日推送精选对象，每人配一段&lt;span class=&quot;ser&quot;&gt;想象中的初次约会&lt;/span&gt;。">Curated matches every Sunday, each with an <span class="ser">imagined first date</span>.</p>
-      <div class="cs-meta"><div><span class="k" data-en="Role" data-zh="角色">Role</span><span class="v" data-en="Builder · AI Hackathon House" data-zh="独立构建 · AI Hackathon House">Builder · AI Hackathon House</span></div><div><span class="k" data-en="Timeline" data-zh="时间">Timeline</span><span class="v" data-en="10-hour hackathon, now an MVP" data-zh="10 小时黑客松，现为 MVP">10-hour hackathon, now an MVP</span></div><div><span class="k" data-en="Platform" data-zh="平台">Platform</span><span class="v" data-en="App inside ChatGPT, via MCP" data-zh="通过 MCP 接入 ChatGPT">App inside ChatGPT, via MCP</span></div><div><span class="k" data-en="Status" data-zh="状态">Status</span><span class="v" data-en="Top 3 out of 40 teams" data-zh="40 支队伍中排名前 3">Top 3 out of 40 teams</span></div></div>
-      
+      <p class="cs-line" data-en="Curated matches every Sunday, each with an imagined first date, so all you do is show up" data-zh="每周日推送精选对象，每人配一段初次约会的想象，只需要赴约">Curated matches every Sunday, each with an imagined first date, so all you do is show up</p>
     </div>
-    <div class="cs-vis cv-video fade-in" data-delay="120"><video src="assets/dites-flow.mp4" poster="assets/dites-flow-poster.jpg" autoplay muted loop playsinline preload="metadata" aria-label="DITES product flow in ChatGPT"></video></div>
   </header>
-  <div class="cs-mets fade-in"><div><b>Top 3</b><span data-en="Out of 40 teams" data-zh="40 支队伍中">Out of 40 teams</span></div><div><b>10 hrs</b><span data-en="Idea to live prototype" data-zh="从构想到可用原型">Idea to live prototype</span></div></div>
-  <section class="cs-sec fade-in"><div class="cs-h"><span class="cs-n">01</span><h2 data-en="The problem" data-zh="要解决的问题">The problem</h2></div><div class="cs-b"><p class="cs-p" data-en="Dating apps keep people swiping and chatting, and few chats turn into a real meeting. DITES shortens the online part: pick once a week, and let AI handle the logistics so two people just show up." data-zh="约会软件让人一直刷、一直聊，真正见面的很少。DITES 把线上挑人的步骤缩短：每周认真选一次，剩下的安排交给 AI，两个人直接去见面。">Dating apps keep people swiping and chatting, and few chats turn into a real meeting. DITES shortens the online part: pick once a week, and let AI handle the logistics so two people just show up.</p></div></section><section class="cs-sec fade-in"><div class="cs-h"><span class="cs-n">02</span><h2 data-en="User Journey" data-zh="用户旅程">User Journey</h2></div><div class="cs-b"><div class="cs-path"><div class="cs-ph"><span data-en="Step" data-zh="步骤">Step</span><span data-en="What the user does" data-zh="用户做什么">What the user does</span><span data-en="What AI does" data-zh="AI 做什么">What AI does</span></div><div class="cs-step"><div class="cs-sn"><b>01</b><span data-en="Set up in chat" data-zh="在对话里建档">Set up in chat</span></div><div class="cs-u"><em class="cs-who" data-en="You" data-zh="用户">You</em><p data-en="Adds DITES to ChatGPT, shares photos and answers a few questions." data-zh="在 ChatGPT 里添加 DITES，上传照片、回答几个问题。">Adds DITES to ChatGPT, shares photos and answers a few questions.</p></div><div class="cs-a"><em class="cs-who ai">AI</em><p data-en="Drafts a profile from the conversation for the user to confirm." data-zh="根据对话写出档案初稿，由用户确认。">Drafts a profile from the conversation for the user to confirm.</p></div></div><div class="cs-step"><div class="cs-sn"><b>02</b><span data-en="Sunday drop" data-zh="周日推荐">Sunday drop</span></div><div class="cs-u"><em class="cs-who" data-en="You" data-zh="用户">You</em><p data-en="Gets about a dozen people on Sunday night." data-zh="周日晚收到十几个人的推荐。">Gets about a dozen people on Sunday night.</p></div><div class="cs-a"><em class="cs-who ai">AI</em><p data-en="Picks matches and imagines a first date for each one, built on shared interests." data-zh="挑选匹配对象，并基于共同兴趣，为每个人想象一段第一次见面的场景。">Picks matches and imagines a first date for each one, built on shared interests.</p></div></div><div class="cs-step"><div class="cs-sn"><b>03</b><span data-en="Why this person" data-zh="为什么是 TA">Why this person</span></div><div class="cs-u"><em class="cs-who" data-en="You" data-zh="用户">You</em><p data-en="Opens a scene to see who the person is." data-zh="点开场景，看看对方是谁。">Opens a scene to see who the person is.</p></div><div class="cs-a"><em class="cs-who ai">AI</em><p data-en="Explains why they fit, with a short profile that highlights what is distinctive." data-zh="说明你们为什么合适，并附上一段突出对方特点的简介。">Explains why they fit, with a short profile that highlights what is distinctive.</p></div></div><div class="cs-step"><div class="cs-sn"><b>04</b><span data-en="Ask anything" data-zh="想问就问">Ask anything</span></div><div class="cs-u"><em class="cs-who" data-en="You" data-zh="用户">You</em><p data-en="Asks ChatGPT, for example, “What does he look for in a date?”" data-zh="直接问 ChatGPT，比如“他约会时看重什么？”">Asks ChatGPT, for example, “What does he look for in a date?”</p></div><div class="cs-a"><em class="cs-who ai">AI</em><p data-en="Answers from the match’s profile, then offers Yes or another question." data-zh="基于对方的档案回答，再给出“Yes”或继续追问的选项。">Answers from the match’s profile, then offers Yes or another question.</p></div></div><div class="cs-step"><div class="cs-sn"><b>05</b><span data-en="Just show up" data-zh="直接见面">Just show up</span></div><div class="cs-u"><em class="cs-who" data-en="You" data-zh="用户">You</em><p data-en="Says yes to up to 3 people, then confirms or changes the time." data-zh="最多对 3 个人说 Yes，然后确认或修改时间。">Says yes to up to 3 people, then confirms or changes the time.</p></div><div class="cs-a"><em class="cs-who ai">AI</em><p data-en="After a mutual yes, proposes a time and a public, daytime place that suits both." data-zh="双方都说 Yes 后，推荐一个两人都方便的时间和白天的公共场所。">After a mutual yes, proposes a time and a public, daytime place that suits both.</p></div></div></div></div></section><section class="cs-sec fade-in"><div class="cs-h"><span class="cs-n">03</span><h2 data-en="Key product decisions" data-zh="关键产品决策">Key product decisions</h2></div><div class="cs-b"><div class="cs-cards"><div class="cs-card"><h3 data-en="No new app" data-zh="不做新 App">No new app</h3><p data-en="DITES lives inside ChatGPT. I only designed what ChatGPT can’t provide: card size and button colour." data-zh="DITES 直接长在 ChatGPT 里。我只设计 ChatGPT 给不了的部分：卡片尺寸和按钮颜色。">DITES lives inside ChatGPT. I only designed what ChatGPT can’t provide: card size and button colour.</p></div><div class="cs-card"><h3 data-en="Profiles that sell the person" data-zh="会“推销”人的档案">Profiles that sell the person</h3><p data-en="AI writes a short biography around what is distinctive. Softer data such as dealbreakers stays backend-only, and sensitive traits are never inferred." data-zh="AI 围绕一个人的独特之处写简介。像雷点这类偏软的信息只留在后台，也从不推断敏感属性。">AI writes a short biography around what is distinctive. Softer data such as dealbreakers stays backend-only, and sensitive traits are never inferred.</p></div><div class="cs-card"><h3 data-en="Scarcity by design" data-zh="刻意的稀缺">Scarcity by design</h3><p data-en="One drop a week and &lt;span class=&quot;hl&quot;&gt;3 yeses&lt;/span&gt; make people choose with care instead of swiping." data-zh="每周一次推荐、最多 &lt;span class=&quot;hl&quot;&gt;3 个 Yes&lt;/span&gt;，让人认真选，而不是随手刷。">One drop a week and <span class="hl">3 yeses</span> make people choose with care instead of swiping.</p></div><div class="cs-card"><h3 data-en="Scenes over bios" data-zh="用场景代替简介">Scenes over bios</h3><p data-en="Each match comes with an imagined first date, built from their most specific shared interest." data-zh="每个推荐都配一段想象中的第一次约会，取材于两人最具体的共同兴趣。">Each match comes with an imagined first date, built from their most specific shared interest.</p></div><div class="cs-card"><h3 data-en="Logistics handled by AI" data-zh="约会安排交给 AI">Logistics handled by AI</h3><p data-en="After a mutual yes, AI proposes a time and place that suit both, so no one negotiates in chat. They confirm and just show up." data-zh="双方都说 Yes 后，AI 直接提议两人都合适的时间和地点，不用在聊天里来回商量。确认后，只管赴约。">After a mutual yes, AI proposes a time and place that suit both, so no one negotiates in chat. They confirm and just show up.</p></div><div class="cs-card"><h3 data-en="Safe by default" data-zh="默认安全">Safe by default</h3><p data-en="First dates are planned in public places, in daytime, for about two hours." data-zh="第一次见面默认安排在白天的公共场所，约两小时。">First dates are planned in public places, in daytime, for about two hours.</p></div></div></div></section><section class="cs-sec fade-in"><div class="cs-h"><span class="cs-n">04</span><h2 data-en="What I built in 10 hours" data-zh="10 小时里我做了什么">What I built in 10 hours</h2></div><div class="cs-b"><ul class="cs-list"><li><h3 data-en="Product spec and user flow" data-zh="产品方案与用户流程">Product spec and user flow</h3><p data-en="From the Sunday drop to the confirmed date, step by step." data-zh="从周日推荐到确认约会，一步步拆清楚。">From the Sunday drop to the confirmed date, step by step.</p></li><li><h3 data-en="Backend prompts" data-zh="后台提示词">Backend prompts</h3><p data-en="Profile setup from chat history, and first-date scene cards." data-zh="基于聊天记录的建档，以及第一次见面的场景卡。">Profile setup from chat history, and first-date scene cards.</p></li><li><h3 data-en="In-ChatGPT UI and brand" data-zh="ChatGPT 内的 UI 与品牌">In-ChatGPT UI and brand</h3><p data-en="Card UI, the logo and the product video." data-zh="卡片 UI、Logo 和产品演示视频。">Card UI, the logo and the product video.</p></li></ul></div></section><section class="cs-sec fade-in"><div class="cs-h"><span class="cs-n">05</span><h2 data-en="What’s next" data-zh="下一步">What’s next</h2></div><div class="cs-b"><p class="cs-p" data-en="Bringing the scenes to life with each person’s animated avatar, and testing whether imagined first dates lead to more mutual yeses." data-zh="用每个人的动态卡通形象让场景动起来，并验证“想象中的第一次约会”能否带来更多双向 Yes。">Bringing the scenes to life with each person’s animated avatar, and testing whether imagined first dates lead to more mutual yeses.</p></div></section>
+  <div class="tr"><a href="#sec-01"><i>01</i><svg class="tr-ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18h6"/><path d="M10 22h4"/><path d="M15.1 14c.2-1 .7-1.7 1.4-2.5A4.6 4.6 0 0 0 18 8 6 6 0 0 0 6 8c0 1 .2 2.2 1.5 3.5.7.7 1.3 1.5 1.5 2.5"/></svg><span data-en="Ideation" data-zh="需求洞察">Ideation</span><b>↓</b></a></div><section id="sec-01" class="cs-sec cs-full fade-in"><div class="cs-h"><span class="cs-n">01</span><h2 data-en="Ideation" data-zh="需求洞察">Ideation</h2></div><div class="cs-b"><p class="id-lead" data-en="Dating is shifting from endless swiping to AI that curates a handful of people and makes the meeting happen." data-zh="约会正在从“刷资料”，走向由 AI 精选少数人、并促成真实相遇。">Dating is shifting from endless swiping to AI that curates a handful of people and makes the meeting happen.</p><div class="id-grid"><span class="id-arrow" aria-hidden="true">→</span><div class="id-col id-old"><span class="id-k" data-en="Internet era" data-zh="互联网时代">Internet era</span><h3 data-en="Traditional dating apps" data-zh="传统约会 App">Traditional dating apps</h3><div class="id-logos">
+<div class="id-app"><img class="id-logo" src="assets/lg-tinder.webp" alt="" loading="lazy"><div><b data-en="Tinder" data-zh="Tinder">Tinder</b><p data-en="Endless swiping, judged on photos" data-zh="无限滑动，看照片做决定">Endless swiping, judged on photos</p></div></div>
+<div class="id-app"><img class="id-logo" src="assets/lg-bumble.webp" alt="" loading="lazy"><div><b data-en="Bumble" data-zh="Bumble">Bumble</b><p data-en="Tags, filters and rules on who messages first" data-zh="标签筛选，规则决定谁先开口">Tags, filters and rules on who messages first</p></div></div>
+<div class="id-app"><img class="id-logo" src="assets/lg-hinge.webp" alt="" loading="lazy"><div><b data-en="Hinge" data-zh="Hinge">Hinge</b><p data-en="Profile prompts, followed by long chats" data-zh="资料问答，然后是漫长的线上聊天">Profile prompts, followed by long chats</p></div></div>
+<div class="id-app"><img class="id-logo" src="assets/lg-cmb.webp" alt="" loading="lazy"><div><b data-en="Coffee Meets Bagel" data-zh="Coffee Meets Bagel">Coffee Meets Bagel</b><p data-en="A few matches a day, followed by slow chats" data-zh="每天定时推送几位对象，然后线上慢慢聊">A few matches a day, followed by slow chats</p></div></div>
+</div><div class="id-traits"><em data-en="Tag-based matching" data-zh="标签匹配">Tag-based matching</em><em data-en="Choice overload" data-zh="选择过载">Choice overload</em><em data-en="Lots of chat, few dates" data-zh="聊很多，见很少">Lots of chat, few dates</em></div></div><div class="id-col id-new"><span class="id-k" data-en="AI era" data-zh="AI 时代">AI era</span><h3 data-en="A new wave of AI-native dating apps" data-zh="新一代 AI 约会产品">A new wave of AI-native dating apps</h3><div class="id-logos">
+<div class="id-app"><img class="id-logo" src="assets/lg-overtone.webp" alt="" loading="lazy"><div><b data-en="Overtone" data-zh="Overtone">Overtone</b><p data-en="From Hinge’s founder: an AI matchmaker that skips swiping and sends only curated matches" data-zh="Hinge 创始人新作：AI 红娘，不刷卡，只推精选对象">From Hinge’s founder: an AI matchmaker that skips swiping and sends only curated matches</p></div></div>
+<div class="id-app"><img class="id-logo" src="assets/lg-ditto.webp" alt="" loading="lazy"><div><b data-en="Ditto" data-zh="Ditto">Ditto</b><p data-en="No swiping or chatting: AI sets up the in-person date for you" data-zh="不刷不聊，由 AI 直接帮你约好线下见面">No swiping or chatting: AI sets up the in-person date for you</p></div></div>
+<div class="id-app"><img class="id-logo" src="assets/lg-timeleft.webp" alt="" loading="lazy"><div><b data-en="Timeleft" data-zh="Timeleft">Timeleft</b><p data-en="No filters: matched on personality, straight to dinner with strangers" data-zh="去掉所有筛选，按性格匹配，直接约一场盲盒晚餐">No filters: matched on personality, straight to dinner with strangers</p></div></div>
+<div class="id-app"><img class="id-logo" src="assets/lg-222.webp" alt="" loading="lazy"><div><b data-en="222" data-zh="222">222</b><p data-en="Builds a psychological profile, then plans who you meet, where and what you do" data-zh="算法生成心理画像，系统直接安排“和谁、去哪、玩什么”">Builds a psychological profile, then plans who you meet, where and what you do</p></div></div>
+</div><div class="id-traits"><em data-en="No swiping" data-zh="不划资料">No swiping</em><em data-en="High context" data-zh="深度语境">High context</em><em data-en="Zero planning" data-zh="零规划">Zero planning</em><em data-en="Meet in person" data-zh="回到线下">Meet in person</em></div></div></div></div></section><div class="tr"><a href="#sec-02"><i>02</i><svg class="tr-ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2 2 7l10 5 10-5-10-5z"/><path d="m2 17 10 5 10-5"/><path d="m2 12 10 5 10-5"/></svg><span data-en="Feature design" data-zh="功能设计">Feature design</span><b>↓</b></a></div><section id="sec-02" class="cs-sec cs-full fade-in"><div class="cs-h"><span class="cs-n">02</span><h2 data-en="Feature design" data-zh="功能设计">Feature design</h2></div><div class="cs-b"><div class="dt-fs"><div class="dt-f"><div class="dt-t"><span class="dt-n">01</span><em class="dt-tag" data-en="AI-native" data-zh="AI 原生">AI-native</em><h3 data-en="Lives inside ChatGPT" data-zh="长在 ChatGPT 里">Lives inside ChatGPT</h3><p data-en="DITES runs inside ChatGPT via MCP. Onboarding, matching and invitations all happen within everyday conversations, with nothing to download and nothing to learn." data-zh="DITES 通过 MCP 直接长在 ChatGPT 里。建档、筛选与邀约均在用户日常对话中自然完成，零下载、零学习成本。">DITES runs inside ChatGPT via MCP. Onboarding, matching and invitations all happen within everyday conversations, with nothing to download and nothing to learn.</p></div><div class="dt-vis"><img src="assets/dites-mcp.webp" alt="Adding DITES as a custom MCP server in ChatGPT" loading="lazy"></div></div><div class="dt-f"><div class="dt-t"><span class="dt-n">02</span><em class="dt-tag" data-en="Scarcity" data-zh="稀缺性">Scarcity</em><h3 data-en="14 picks every Sunday, up to 3 dates a week" data-zh="周日推荐 14 个，每周约会最多 3 人">14 picks every Sunday, up to 3 dates a week</h3><p data-en="Every Sunday brings 14 curated picks and up to 3 invitations, replacing mindless swiping with scarcity. AI handles matching and scheduling end to end." data-zh="每周日定量推送 14 位人选、最多发出 3 个邀约，用稀缺感替代盲目左滑右滑；匹配与协调全程交由 AI 打理。">Every Sunday brings 14 curated picks and up to 3 invitations, replacing mindless swiping with scarcity. AI handles matching and scheduling end to end.</p></div><div class="dt-vis"><img src="assets/dites-step-drop.webp" alt="Sunday drop of 14 date scenes" loading="lazy"></div></div><div class="dt-f"><div class="dt-t"><span class="dt-n">03</span><em class="dt-tag" data-en="High-context matching" data-zh="高语境匹配">High-context matching</em><h3 data-en="Scenes over bios" data-zh="用场景代替简介">Scenes over bios</h3><p data-en="No more flat lists of tags. Using the context it has built up about each person, AI finds what two people genuinely share, sketches a first-date scene and explains why they’re a good fit." data-zh="告别干瘪的标签罗列。基于 AI 积累的深度语境，捕捉两人真实的契合点，直接为你勾勒一段初次约会场景，并阐明合拍理由。">No more flat lists of tags. Using the context it has built up about each person, AI finds what two people genuinely share, sketches a first-date scene and explains why they’re a good fit.</p></div><div class="dt-vis"><img src="assets/dites-step-scene.webp" alt="An imagined first date scene" loading="lazy"></div></div><div class="dt-f"><div class="dt-t"><span class="dt-n">04</span><em class="dt-tag" data-en="From answers to action" data-zh="从被动问答到主动执行">From answers to action</em><h3 data-en="Ask anything, then just show up" data-zh="想问就问，然后直接见面">Ask anything, then just show up</h3><p data-en="Ask AI about a match at any time. Once both say yes, AI proposes the time and place and plans a personal first-meeting surprise, taking things straight offline." data-zh="遇到心动对象可随时向 AI 提问了解细节；一旦双向确认，AI 主动敲定时间与地点，直奔真实线下，用深度语境定制专属初遇惊喜">Ask AI about a match at any time. Once both say yes, AI proposes the time and place and plans a personal first-meeting surprise, taking things straight offline.</p></div><div class="dt-vis two"><img src="assets/dites-step-ask.webp" alt="Asking about a match" loading="lazy"><img src="assets/dites-step-date.webp" alt="AI proposes a date" loading="lazy"></div></div></div></div></section><div class="tr"><a href="#sec-03"><i>03</i><svg class="tr-ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="13.5" cy="6.5" r="1"/><circle cx="17.5" cy="10.5" r="1"/><circle cx="8.5" cy="7.5" r="1"/><circle cx="6.5" cy="12.5" r="1"/><path d="M12 2a10 10 0 0 0 0 20c.9 0 1.7-.7 1.7-1.7 0-.4-.2-.8-.4-1.1-.3-.3-.4-.7-.4-1.1 0-.9.8-1.7 1.7-1.7h2A5.6 5.6 0 0 0 22 11c0-5-4.5-9-10-9z"/></svg><span data-en="Design" data-zh="设计">Design</span><b>↓</b></a></div><section id="sec-03" class="cs-sec cs-full fade-in"><div class="cs-h"><span class="cs-n">03</span><h2 data-en="Design" data-zh="设计">Design</h2></div><div class="cs-b"><div class="dt-d"><span class="ps-k">VI</span><p data-en="Two map pins form a heart for two people meeting in real life, and the wordmark sits on a sunset horizon with its reflection, like a first date at golden hour." data-zh="两个地图定位标拼成一颗心，代表两个人在线下真实相遇；字标落在日落的地平线上，倒影如水，像一场黄昏的初次约会。">Two map pins form a heart for two people meeting in real life, and the wordmark sits on a sunset horizon with its reflection, like a first date at golden hour.</p><div class="dt-lshot dt-lone"><img src="assets/dites-gif-first.webp" alt="DITES wordmark and tagline" loading="lazy"><span class="dt-badge"><img src="assets/dites-logo.svg" alt="DITES logo"></span></div></div><div class="dt-d dt-ui"><span class="ps-k">UI/UX</span><p data-en="I designed only what ChatGPT doesn’t provide: scene cards, card sizing, button colours and the brand, so DITES feels native to ChatGPT while keeping its own character." data-zh="只设计 ChatGPT 给不了的部分：场景卡片、卡片尺寸、按钮颜色和品牌，让 DITES 在对话里自然融入，又有自己的个性。">I designed only what ChatGPT doesn’t provide: scene cards, card sizing, button colours and the brand, so DITES feels native to ChatGPT while keeping its own character.</p><div class="ug"><div class="ug-gal"><div class="ug-frame"><img class="on" src="assets/dt-ui-1-auth.webp" alt="One-tap OAuth sign-in connects ChatGPT to DITES" loading="lazy"><img class="" src="assets/dt-ui-2-picked.webp" alt="Details DITES picked up from your chats, ready to confirm" loading="lazy"><img class="" src="assets/dt-ui-3-basics.webp" alt="Step 1 of 3: the basics" loading="lazy"><img class="" src="assets/dt-ui-4-who.webp" alt="Step 2 of 3: who you’d like to meet" loading="lazy"><img class="" src="assets/dt-ui-5-plans.webp" alt="Step 3 of 3: availability, neighbourhoods and vibe" loading="lazy"><img class="" src="assets/dt-ui-6-confirm.webp" alt="A final review before the card is created" loading="lazy"><img class="" src="assets/dt-ui-7-card.webp" alt="The profile card, visible only to matches" loading="lazy"><img class="" src="assets/dt-ui-8-welcome.webp" alt="Welcome to the dating pool: how each week works" loading="lazy"><button class="ug-nav prev" aria-label="Previous">‹</button><button class="ug-nav next" aria-label="Next">›</button></div><div class="ug-cap"><p class="on"><b>01</b><span data-en="One-tap OAuth sign-in connects ChatGPT to DITES" data-zh="一键 OAuth 登录，把 ChatGPT 连到 DITES">One-tap OAuth sign-in connects ChatGPT to DITES</span></p><p class=""><b>02</b><span data-en="Details DITES picked up from your chats, ready to confirm" data-zh="DITES 从对话中整理出的信息，确认即可">Details DITES picked up from your chats, ready to confirm</span></p><p class=""><b>03</b><span data-en="Step 1 of 3: the basics" data-zh="第 1 步：基本信息">Step 1 of 3: the basics</span></p><p class=""><b>04</b><span data-en="Step 2 of 3: who you’d like to meet" data-zh="第 2 步：想认识什么样的人">Step 2 of 3: who you’d like to meet</span></p><p class=""><b>05</b><span data-en="Step 3 of 3: availability, neighbourhoods and vibe" data-zh="第 3 步：空闲时间、常去地点和约会偏好">Step 3 of 3: availability, neighbourhoods and vibe</span></p><p class=""><b>06</b><span data-en="A final review before the card is created" data-zh="生成卡片前的最后确认">A final review before the card is created</span></p><p class=""><b>07</b><span data-en="The profile card, visible only to matches" data-zh="生成的个人卡片，仅对匹配对象可见">The profile card, visible only to matches</span></p><p class=""><b>08</b><span data-en="Welcome to the dating pool: how each week works" data-zh="加入约会池：一周的节奏一目了然">Welcome to the dating pool: how each week works</span></p></div><div class="ug-thumbs"><button class="on" data-i="0" aria-label="One-tap OAuth sign-in connects ChatGPT to DITES"><img src="assets/dt-ui-1-auth.webp" alt="" loading="lazy"></button><button class="" data-i="1" aria-label="Details DITES picked up from your chats, ready to confirm"><img src="assets/dt-ui-2-picked.webp" alt="" loading="lazy"></button><button class="" data-i="2" aria-label="Step 1 of 3: the basics"><img src="assets/dt-ui-3-basics.webp" alt="" loading="lazy"></button><button class="" data-i="3" aria-label="Step 2 of 3: who you’d like to meet"><img src="assets/dt-ui-4-who.webp" alt="" loading="lazy"></button><button class="" data-i="4" aria-label="Step 3 of 3: availability, neighbourhoods and vibe"><img src="assets/dt-ui-5-plans.webp" alt="" loading="lazy"></button><button class="" data-i="5" aria-label="A final review before the card is created"><img src="assets/dt-ui-6-confirm.webp" alt="" loading="lazy"></button><button class="" data-i="6" aria-label="The profile card, visible only to matches"><img src="assets/dt-ui-7-card.webp" alt="" loading="lazy"></button><button class="" data-i="7" aria-label="Welcome to the dating pool: how each week works"><img src="assets/dt-ui-8-welcome.webp" alt="" loading="lazy"></button></div></div><div class="ug-txt"><div class="ug-blk"><div class="ux-head"><h3 data-en="Native to ChatGPT, with its own character" data-zh="融入 ChatGPT，又有自己的个性">Native to ChatGPT, with its own character</h3></div><ul class="ug-list"><li><i class="ug-no">01</i><div><b data-en="One-tap connection" data-zh="一键连接 ChatGPT">One-tap connection</b><span data-en="OAuth sign-in links ChatGPT, no new account needed" data-zh="OAuth 登录直接打通，不用重新注册">OAuth sign-in links ChatGPT, no new account needed</span></div></li><li><i class="ug-no">02</i><div><b data-en="Start from what AI already knows" data-zh="从 AI 已知的信息开始">Start from what AI already knows</b><span data-en="Details from past chats are pre-filled; users just confirm and fill gaps" data-zh="对话里已有的信息自动填好，用户只需确认和补全">Details from past chats are pre-filled; users just confirm and fill gaps</span></div></li><li><i class="ug-no">03</i><div><b data-en="Three short steps" data-zh="三步完成建档">Three short steps</b><span data-en="Basics, preferences, then availability and vibe, with clear progress" data-zh="基本信息、想认识谁、时间与偏好，进度清晰可见">Basics, preferences, then availability and vibe, with clear progress</span></div></li><li><i class="ug-no">04</i><div><b data-en="A card instead of a bio" data-zh="用卡片代替简介">A card instead of a bio</b><span data-en="Confirming creates a profile card only matches can see" data-zh="确认后生成个人卡片，只对匹配对象展示">Confirming creates a profile card only matches can see</span></div></li><li><i class="ug-no">05</i><div><b data-en="Know what happens next" data-zh="清楚下一步">Know what happens next</b><span data-en="The welcome screen walks through the week, from the Sunday drop to the date" data-zh="欢迎页讲清一周节奏，从周日推送到见面">The welcome screen walks through the week, from the Sunday drop to the date</span></div></li></ul></div></div></div></div></div></section>
+    <section class="cs-sec fade-in"><div class="cs-h"><span class="cs-n">04</span><h2 data-en="What’s next" data-zh="下一步">What’s next</h2></div><div class="cs-b"><p class="cs-p" data-en="Bringing the scenes to life with each person’s animated avatar, and testing whether imagined first dates lead to more mutual yeses." data-zh="用每个人的动态卡通形象让场景动起来，并验证“想象中的第一次约会”能否带来更多双向 Yes。">Bringing the scenes to life with each person’s animated avatar, and testing whether imagined first dates lead to more mutual yeses.</p></div></section>
   <div class="cs-end fade-in">
     <a class="cs-also" href="index.html#strategy"><span class="ab-tag"><i></i><span data-en="Business strategy" data-zh="商业战略">Business strategy</span></span><b data-en="From market insight to &lt;span class=&quot;ser&quot;&gt;revenue&lt;/span&gt;" data-zh="从市场洞察到&lt;span class=&quot;ser&quot;&gt;收入&lt;/span&gt;">From market insight to <span class="ser">revenue</span></b><em data-en="Value-based pricing · Global Market GTM · Pilot, then scale →" data-zh="价值定价 · 全球市场 GTM · 先试点再放大 →">Value-based pricing · Global Market GTM · Pilot, then scale →</em></a>
     <a class="cs-next" href="proslides.html"><span class="k" data-en="Next project" data-zh="下一个项目">Next project</span><b>ProSlides →</b></a>
   </div>
 </main>
 <script src="assets/case.js"></script>
+<script>(function(){var g=document.querySelector('.ug-gal');if(!g)return;var im=g.querySelectorAll('.ug-frame img'),cp=g.querySelectorAll('.ug-cap p'),th=g.querySelectorAll('.ug-thumbs button'),n=im.length,c=0;
+function go(k){c=(k+n)%n;[im,cp,th].forEach(function(l){l.forEach(function(e,i){e.classList.toggle('on',i===c)})})}
+th.forEach(function(b){b.onclick=function(){go(+b.dataset.i)}});g.querySelector('.prev').onclick=function(){go(c-1)};g.querySelector('.next').onclick=function(){go(c+1)}})();</script>
 </body>
 </html>

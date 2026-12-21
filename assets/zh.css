@@ -1,0 +1,12 @@
+/* Chinese typography: Noto Sans SC for text, Noto Serif SC for the accent words
+   (the Chinese counterpart of the English italic serif). Latin keeps Figtree. */
+html[lang="zh"] body{font-family:'Figtree','Noto Sans SC','PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif!important;-webkit-font-smoothing:antialiased}
+html[lang="zh"] .ser{font-family:'Figtree','Noto Serif SC','Songti SC',serif!important;font-style:normal!important;font-weight:600!important;font-size:1em!important;letter-spacing:.02em!important}
+html[lang="zh"] h1,html[lang="zh"] h2,html[lang="zh"] h3,html[lang="zh"] h4{letter-spacing:.01em!important}
+html[lang="zh"] .pj-title,html[lang="zh"] .cs-line,html[lang="zh"] .ab-h{font-weight:500!important;line-height:1.4!important}
+html[lang="zh"] .cs-h h2,html[lang="zh"] .c-name,html[lang="zh"] .ps-feat h3,html[lang="zh"] .dt-t h3,html[lang="zh"] .cs-card h3{font-weight:500!important}
+html[lang="zh"] .hsub,html[lang="zh"] .c-line,html[lang="zh"] .cs-p,html[lang="zh"] .cs-intro,html[lang="zh"] .dt-t p,html[lang="zh"] .ps-feat p,html[lang="zh"] .dt-d>p,html[lang="zh"] .ps-sub2>p{font-weight:400;line-height:1.8!important;letter-spacing:.02em!important}
+html[lang="zh"] .c-pts li,html[lang="zh"] .cs-list p,html[lang="zh"] .cs-u p,html[lang="zh"] .cs-a p,html[lang="zh"] figcaption{line-height:1.75!important;letter-spacing:.02em}
+/* small labels: no wide tracking for Chinese */
+html[lang="zh"] .eyebrow,html[lang="zh"] .stats span,html[lang="zh"] .c-tag,html[lang="zh"] .c-met span,html[lang="zh"] .cs-meta .k,html[lang="zh"] .cs-mets span,html[lang="zh"] .ab-tag,html[lang="zh"] .cs-ph,html[lang="zh"] .cs-next .k,html[lang="zh"] .ps-gate,html[lang="zh"] .ps-cap,html[lang="zh"] .dt-tag,html[lang="zh"] .ps-pain{letter-spacing:.04em!important;text-transform:none!important}
+html[lang="zh"] .stats span,html[lang="zh"] .c-met span,html[lang="zh"] .cs-mets span{font-weight:500!important;font-size:12.5px!important}

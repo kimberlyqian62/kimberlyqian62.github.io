@@ -130,11 +130,21 @@ html[lang="zh"] .hsub{letter-spacing:.01em}
 .hsub b{font-weight:inherit!important;color:inherit!important}
 .stats b{color:#7A8650!important}
 .stats b i{color:inherit!important}
+p,li,h3,b{text-wrap-style:pretty}
+.dd{position:relative;display:inline-flex}
+.dd .dd-c{display:inline-block;margin-left:6px;font-size:10px;transition:transform .2s;opacity:.7}
+.dd:hover .dd-c,.dd.open .dd-c{transform:rotate(180deg)}
+.dd-m{position:absolute;top:calc(100% + 10px);left:50%;transform:translate(-50%,-4px);min-width:160px;padding:6px;border-radius:18px;background:rgba(255,255,255,.96);border:1px solid rgba(18,18,18,.06);box-shadow:0 14px 34px rgba(60,80,120,.16);display:grid;gap:2px;opacity:0;visibility:hidden;transition:opacity .18s,transform .18s,visibility .18s;z-index:50}
+.dd-m::before{content:"";position:absolute;left:0;right:0;top:-12px;height:12px}
+.dd:hover .dd-m,.dd.open .dd-m,.dd:focus-within .dd-m{opacity:1;visibility:visible;transform:translate(-50%,0)}
+.links .dd-m a{display:block;padding:10px 16px!important;border-radius:12px;background:transparent!important;box-shadow:none!important;font-size:14px!important;white-space:nowrap}
+.links .dd-m a:hover{background:var(--lime)!important}
+.links .dd a.dd-t{display:inline-flex;align-items:center}
 </style>
 <section class="hero" id="top">
   <div class="mist m1" aria-hidden="true"></div><div class="mist m2" aria-hidden="true"></div><div class="mist m3" aria-hidden="true"></div>
   <nav class="nav fade-in" style="--fade-y:-20px" data-delay="0">
-    <div class="links"><a href="#about">About</a><a href="#projects">Products</a><a href="#strategy">Strategy</a></div>
+    <div class="links"><a href="#about">About</a><div class="dd"><a href="#projects" class="dd-t">Products<span class="dd-c" aria-hidden="true">▾</span></a><div class="dd-m" role="menu"><a href="#ps" role="menuitem">ProSlides</a><a href="#dt" role="menuitem">DITES</a></div></div><a href="#strategy">Strategy</a></div>
     <div class="navr"><div class="lang" role="group" aria-label="Language"><button type="button" data-lang="en" aria-pressed="true">EN</button><i>/</i><button type="button" data-lang="zh" aria-pressed="false">中</button></div></div>
   </nav>
   <div class="hgrid">
@@ -236,7 +246,7 @@ html[lang="zh"] .ab-tag{letter-spacing:.12em}
 .c-pts li{position:relative;padding-left:18px;font-size:14px;line-height:1.55;color:#6B6F78}
 .c-pts li::before{content:"";position:absolute;left:0;top:.62em;width:7px;height:7px;border-radius:50%;background:#B9CB6A}
 .c-met{display:flex;gap:28px;margin-top:auto;padding-top:22px}
-.c-met b{display:block;font-size:clamp(20px,1.7vw,26px);font-weight:500;letter-spacing:-.02em;color:#7A8650}
+.c-met b{display:block;line-height:1.2;height:1.2em;font-size:clamp(20px,1.7vw,26px);font-weight:500;letter-spacing:-.02em;color:#7A8650}
 .c-met span{display:block;font-size:10.5px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:#8A8E86;margin-top:6px}
 .c-ctas{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}
 .c-case{display:inline-flex;align-items:center;gap:8px;font-size:14px;font-weight:500;color:#fff;background:#14161B;padding:9px 18px;border-radius:999px;transition:transform .2s}
@@ -291,36 +301,36 @@ html[lang="zh"] .c-met span,html[lang="zh"] .st-n span,html[lang="zh"] .c-tag,ht
     <h2 class="pj-title fade-in" data-delay="100" data-en="&lt;span class=&quot;ser&quot;&gt;End-to-End&lt;/span&gt; AI Product Building" data-zh="端到端的 &lt;span class=&quot;ser&quot;&gt;AI 产品&lt;/span&gt;打造"><span class="ser">End-to-End</span> AI Product Building</h2>
   </div>
   <div class="cards" id="cards">
-    <div class="cwrap"><article class="card">
+    <div class="cwrap" id="ps"><article class="card">
       <div class="c-txt">
         <div class="c-top"><span class="c-num">01</span><span class="c-tag" data-en="AI productivity agent" data-zh="AI 效率 Agent">AI productivity agent</span></div>
         <h3 class="c-name"><a href="proslides.html">ProSlides</a></h3>
-        <div class="c-role" data-en="Product Lead · 2026 – Present" data-zh="产品负责人 · 2026 至今">Product Lead · 2026 – Present</div>
-        <p class="c-line" data-en="An AI presentation workspace for visually rich, editable decks, without generic templates or AI slop." data-zh="AI 演示文稿工作台：视觉出众、可继续编辑，告别千篇一律的模板和 AI 味。">An AI presentation workspace for visually rich, editable decks, without generic templates or AI slop.</p>
+        <div class="c-role" data-en="Product Lead · Pixeland · 2026 – Present" data-zh="产品负责人 · Pixeland · 2026 至今">Product Lead · Pixeland · 2026 – Present</div>
+        <p class="c-line" data-en="An AI slide agent for accurate, tasteful, fully editable decks with no AI slop" data-zh="生成内容精准、审美在线、可编辑的无 AI 味 PPT Agent">An AI slide agent for accurate, tasteful, fully editable decks with no AI slop</p>
         <ul class="c-pts">
-          <li data-en="Human-in-the-loop flow locks narrative and visuals upfront" data-zh="人机协同，先锁定叙事和视觉方向">Human-in-the-loop flow locks narrative and visuals upfront</li>
-          <li data-en="Agent-led workspace pairs chat with direct canvas editing" data-zh="Agent 主导的工作台：对话修改与画布直接编辑无缝结合">Agent-led workspace pairs chat with direct canvas editing</li>
-          <li data-en="Image-to-editable slides stand apart from report-style AI decks" data-zh="图片转可编辑幻灯片，视觉表现远超报告式的 AI PPT">Image-to-editable slides stand apart from report-style AI decks</li>
-          <li data-en="Rubric evals, traces and tracking pinpoint failure modes" data-zh="评分评测、trace 复盘和埋点追踪，精准定位问题">Rubric evals, traces and tracking pinpoint failure modes</li>
-        </ul>
-        <div class="c-met"><div><b>3 mo</b><span data-en="0→1 idea to launch" data-zh="0→1 从构想到上线">0→1 idea to launch</span></div><div><b>CN &amp; US</b><span data-en="Paying users" data-zh="付费用户">Paying users</span></div></div>
+          <li data-en="Rethought AI generation around users’ real pain points" data-zh="围绕用户真实痛点，创新 AI 生成方式">Rethought AI generation around users’ real pain points</li>
+          <li data-en="A guided, human-in-the-loop creation flow" data-zh="人机协同，打造引导式的创作流程">A guided, human-in-the-loop creation flow</li>
+          <li data-en="Seamless switching between agent chat and manual editing" data-zh="智能体对话与手动操作无缝衔接">Seamless switching between agent chat and manual editing</li>
+          <li data-en="Tasteful UI/UX and an agent with personality: efficient, effortless, detail-oriented" data-zh="UI/UX 与 Agent 兼具审美与性格，高效、零门槛、重细节">Tasteful UI/UX and an agent with personality: efficient, effortless, detail-oriented</li>
+          </ul>
+        <div class="c-met"><div><b>3 mo</b><span data-en="0→1 to public launch" data-zh="0→1 到公开上线">0→1 to public launch</span></div><div><b>12%</b><span data-en="Paid rate, 3× benchmark" data-zh="付费率，市场基准 3 倍">Paid rate, 3× benchmark</span></div></div>
         <div class="c-ctas"><a class="c-case" href="proslides.html"><span data-en="Read case study" data-zh="查看项目详情">Read case study</span> →</a></div>
       </div>
       <div class="c-vis cv-gif"><img src="assets/proslides-flow.webp" alt="ProSlides product flow: from a prompt to an editable deck" loading="lazy"></div>
     </article></div>
-    <div class="cwrap"><article class="card">
+    <div class="cwrap" id="dt"><article class="card">
       <div class="c-txt">
         <div class="c-top"><span class="c-num">02</span><span class="c-tag" data-en="AI-native social agent" data-zh="AI 原生社交 Agent">AI-native social agent</span></div>
         <h3 class="c-name"><a href="dites.html">DITES</a></h3>
         <div class="c-role" data-en="Builder · AI Hackathon House" data-zh="独立构建 · AI Hackathon House">Builder · AI Hackathon House</div>
-        <p class="c-line" data-en="A ChatGPT dating agent that drops curated matches every Sunday, each with an imagined first date." data-zh="ChatGPT 里的约会 Agent：每周日推送精选对象，每人配一段想象中的初次约会。">A ChatGPT dating agent that drops curated matches every Sunday, each with an imagined first date.</p>
+        <p class="c-line" data-en="A dating agent inside ChatGPT: curated matches every Sunday, each with an imagined first date. All you do is show up." data-zh="ChatGPT 里的约会 Agent：每周日推送精选对象，每人配一段初次约会的想象，只需要赴约">A dating agent inside ChatGPT: curated matches every Sunday, each with an imagined first date. All you do is show up.</p>
         <ul class="c-pts">
           <li data-en="Pick once a week instead of swiping every day" data-zh="每周认真选一次，不用天天刷">Pick once a week instead of swiping every day</li>
           <li data-en="Ask ChatGPT for deeper context and compatibility on any match" data-zh="对任何人都可以问 ChatGPT，深入了解背景和契合度">Ask ChatGPT for deeper context and compatibility on any match</li>
           <li data-en="Imagined date scenes preview the chemistry upfront" data-zh="先看想象中的约会场景，提前感受化学反应">Imagined date scenes preview the chemistry upfront</li>
-          <li data-en="AI sets the time and place; people just show up" data-zh="时间地点由 AI 安排，人只管赴约">AI sets the time and place; people just show up</li>
+          <li data-en="AI sets the time and place; you just show up" data-zh="AI 主动安排时间地点，人只管赴约">AI sets the time and place; you just show up</li>
         </ul>
-        <div class="c-met"><div><b>Top 3</b><span data-en="Out of 40 teams" data-zh="40 支队伍中">Out of 40 teams</span></div><div><b>10 hrs</b><span data-en="Idea to live prototype" data-zh="从构想到可用原型">Idea to live prototype</span></div></div>
+        <div class="c-met"><div><b data-en="Featured" data-zh="精选">Featured</b><span data-en="Hackathon pick" data-zh="黑客松精选项目">Hackathon pick</span></div><div><b>10 hrs</b><span data-en="Idea to live prototype" data-zh="从构想到可用原型">Idea to live prototype</span></div></div>
         <div class="c-ctas"><a class="c-case" href="dites.html"><span data-en="Read case study" data-zh="查看项目详情">Read case study</span> →</a></div>
       </div>
       <div class="c-vis cv-video"><video src="assets/dites-flow.mp4" poster="assets/dites-flow-poster.jpg" autoplay muted loop playsinline preload="metadata" aria-label="DITES product flow in ChatGPT"></video></div>
@@ -419,7 +429,7 @@ html[lang="zh"] .c-met span,html[lang="zh"] .st-n span,html[lang="zh"] .c-tag,ht
   const ABOUT_ZH = '把前沿 AI 做成用户愿意{续费}的产品。';
   const T = {
     '.links a[href="#about"]': ['About', '关于'],
-    '.links a[href="#projects"]': ['Products', '产品'],
+    '.links a.dd-t': ['Products<span class="dd-c" aria-hidden="true">▾</span>', '产品<span class="dd-c" aria-hidden="true">▾</span>'],
     '.links a[href="#strategy"]': ['Strategy', '战略'],
     '.eyebrow': ['<i></i>AI Product Lead', '<i></i>AI 产品负责人'],
     '.hsub': ['Driving rapid <b>0&#8209;to&#8209;1</b> and sustainable growth with product &amp; strategy rigor.', '以产品与战略的严谨，驱动<b>从 0 到 1</b>的快速突破与可持续增长。'],
