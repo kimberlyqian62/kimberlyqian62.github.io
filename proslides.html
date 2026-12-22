@@ -93,22 +93,20 @@
 .pr{align-items:center}.pr-pic img{display:block;width:100%;height:auto;border-radius:18px}.pr-zh{display:none!important}html[lang=zh] .pr-zh{display:block!important}html[lang=zh] .pr-en{display:none!important}
 
 .nw{white-space:nowrap}
-.cx{text-align:left;max-width:1180px;margin:0 auto;font-size:13px}
-.cx-r{display:grid;grid-template-columns:118px minmax(0,1fr) 64px minmax(0,1fr);align-items:start;padding:12px 0;border-top:1px solid var(--line)}
+.cx{position:relative;text-align:left;max-width:1180px;margin:0 auto;font-size:13px}.cx::before{content:"";position:absolute;top:-18px;bottom:-14px;right:-28px;left:calc(40% - 44px);background:linear-gradient(160deg,rgba(230,245,163,.55),rgba(230,245,163,.22) 60%,rgba(230,245,163,.12));clip-path:polygon(96px 0,100% 0,100% 100%,0 100%);border-radius:0 22px 22px 0;pointer-events:none}.cx-r{position:relative}.cx-r .cx-a{padding-right:20px}.cx-r:not(.cx-h){border-top:0;padding:0}.cx-r:not(.cx-h)>div:not(.cx-s){border-top:1px solid var(--line);padding:12px 0}.cx-r:not(.cx-h)>.cx-a{border-top-color:rgba(122,134,80,.2)}.cx-r>.cx-b{padding-right:56px!important}.cx-r>.cx-a{padding-left:44px!important}
+.cx-r{display:grid;grid-template-columns:100px calc(40% - 100px) 56px minmax(0,1fr);align-items:start;padding:12px 0;border-top:1px solid var(--line)}
 .cx-h{border-top:0;padding:0 0 14px;align-items:end}
-.cx-l{font-size:11px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--mute);padding-top:2px}
+.cx-l{font-size:11px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--ink);padding-top:2px}
 html[lang=zh] .cx-l{letter-spacing:.02em;font-size:12px}
 .cx-s{align-self:stretch;position:relative;display:flex;justify-content:center}
-.cx-s::before{content:"";position:absolute;top:-12px;bottom:-12px;left:50%;border-left:1px solid var(--line)}
-.cx-h .cx-s::before{top:auto;bottom:-14px;height:30%}
-.cx-vs{position:relative;align-self:center;width:44px;height:44px;border-radius:50%;background:var(--ink);color:#E6F5A3;display:grid;place-items:center;font-size:15px;font-weight:700;font-style:italic}
+.cx-vs{position:relative;align-self:center;width:44px;height:44px;border-radius:50%;background:var(--ink);color:#E6F5A3;display:grid;place-items:center;font-size:15px;font-weight:700;font-style:italic;transform:translateX(18px)}
 .cx-h i{font-style:normal;font-size:10.5px;font-weight:700;letter-spacing:.14em;text-transform:uppercase}
 .cx-h h3{font-size:19px;font-weight:600;letter-spacing:-.01em;line-height:1.25;margin-top:4px}
 .cx-h em{font-style:normal;font-size:12px;color:var(--mute)}
 .cx-b{color:var(--mute)}.cx-b h3{color:#7C8079}.cx-b i{color:#A3A69F}
 .cx-a{color:var(--ink)}.cx-a i{color:var(--olive)}.cx-a h3{color:var(--ink)}
 .cx-r p{line-height:1.55}
-.cx-ul{grid-template-columns:1fr 1fr;column-gap:18px}
+.cx-ul{column-gap:18px}.cx-a .cx-ul{grid-template-columns:1fr 1fr}
 .cx-g{margin:0}
 .cx-g img{display:block;width:100%;aspect-ratio:16/10;object-fit:cover;object-position:top left;border-radius:8px;border:1px solid var(--line);background:#F1F1EE}
 .cx-b .cx-g img{filter:grayscale(.35);opacity:.9}
@@ -130,7 +128,7 @@ html[lang=zh] .cx-l{letter-spacing:.02em;font-size:12px}
 .cx-a .cx-q{border-color:#C8D58C}
 .cx-q p{font-style:italic;line-height:1.5}
 html[lang=zh] .cx-q p{font-style:normal}
-@media(max-width:899px){.cx-r{grid-template-columns:1fr;gap:8px}.cx-h{grid-template-columns:1fr 44px 1fr;gap:10px}.cx-h .cx-l{display:none}.cx-s{display:none}.cx-h .cx-s{display:flex}.cx-h .cx-s::before{display:none}.cx-b{padding-bottom:6px;border-bottom:1px dashed var(--line)}.cx-ul{grid-template-columns:1fr}.cx-ns{flex-wrap:wrap;gap:16px}}
+@media(max-width:899px){.cx-r>.cx-b{padding-right:0!important}.cx-r>.cx-a{padding-left:0!important}.cx-r:not(.cx-h)>div:not(.cx-s){border-top:0;padding:4px 0}.cx::before{display:none}.cx-r:not(.cx-h){background:none;border-top:1px solid var(--line)}.cx-vs{transform:none}.cx-a .cx-ul{grid-template-columns:1fr}.cx-r{grid-template-columns:1fr;gap:8px}.cx-h{grid-template-columns:1fr 44px 1fr;gap:10px}.cx-h .cx-l{display:none}.cx-s{display:none}.cx-h .cx-s{display:flex}.cx-h .cx-s::before{display:none}.cx-b{padding-bottom:6px;border-bottom:1px dashed var(--line)}.cx-ul{grid-template-columns:1fr}.cx-ns{flex-wrap:wrap;gap:16px}}
 </style>
 <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;500;700&family=Noto+Serif+SC:wght@400;600&display=swap" rel="stylesheet" />
 <link rel="stylesheet" href="assets/zh.css" />
